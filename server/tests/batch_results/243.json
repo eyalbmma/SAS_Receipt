@@ -1,0 +1,62 @@
+{
+  "receipts": [
+    {
+      "id": 19,
+      "merchant_name": "KEDAI UBAT & RUNCIT HONG NING SDN. BHD.",
+      "purchase_date": null,
+      "date_raw": "02/01/16 11:41:47 AM",
+      "parsed_date": null,
+      "total_amount": 6.0,
+      "currency": "SR",
+      "category": null,
+      "items": [
+        {
+          "description": "CLO R OX BLEACH ORIGINAL 4L @11.23",
+          "qty": 1.0,
+          "unit_price": 11.9,
+          "line_total": 11.9,
+          "original_line": null,
+          "low_confidence": null
+        },
+        {
+          "description": "COCON S ALT & LEMON CANDY @4.06",
+          "qty": 4.0,
+          "unit_price": 4.3,
+          "line_total": 17.2,
+          "original_line": null,
+          "low_confidence": null
+        }
+      ],
+      "raw_text": "KEDAI UBAT & RUNCIT HONG NING SDN. BHD.\n(717833-P)\n(GST ID No: 003006163456)\nNO.8, JALAN LANG KUNING,\nKEPONG BARU,\n52100 KUALA LUMPUR.\nTel: 03-6273 2163\n\nBill No : POS/118958\nDate : 02/01/16 11:41:47 AM\nCashier : sdzrin\nPayment : Cash\n\nItem           Qty    Price     Amount\nCLO R OX BLEACH ORIGINAL 4L @11.23\n                  1  11.90     11.90 SR\nCOCON S ALT & LEMON CANDY @4.06\n                  4   4.30     17.20 SR\n\nNet Amt @ GST 6% : 79.30\nCash Paid : 29.10\nCard Paid : 0.00\nChange : 0.00\n(Round Adj). 0.00\n\nGST Summary    Amount     Tax\nSR @ 6%\n27.46           1.64\n\nTHANK YOU\nPLEASE COME AGAIN",
+      "warnings": [
+        "items_sum_inconsistent_with_subtotal: items_sum=29.1, subtotal=79.3",
+        "subtotal_plus_tax_inconsistent_with_total: subtotal=79.3, tax=1.64, total=6.0",
+        "subtotal (79.3) inconsistent with sum of item line_totals (29.10).",
+        "total is missing.",
+        "Unable to parse date; format unclear."
+      ],
+      "confidence": "low",
+      "created_at": "2025-12-04T05:52:23",
+      "raw_subtotal_text": "Net Amt @ GST 6% : 79.30",
+      "raw_total_text": "SR @ 6%",
+      "raw_tax_text": "1.64",
+      "low_confidence": true,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Item totals are inconsistent with receipt total.",
+      "status": "ok",
+      "original_filename": "243.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:52:07.398407",
+  "finished_at": "2025-12-04T05:52:23.269920",
+  "processing_time_seconds": 15.871513
+}

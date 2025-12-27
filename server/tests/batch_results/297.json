@@ -1,0 +1,42 @@
+{
+  "receipts": [
+    {
+      "id": 24,
+      "merchant_name": "Sanyu.Stationery",
+      "purchase_date": "2017-10-06T00:00:00",
+      "date_raw": "06/10/2017",
+      "parsed_date": "2017-10-06T00:00:00",
+      "total_amount": null,
+      "currency": null,
+      "category": null,
+      "items": [],
+      "raw_text": "INV NO: CS-SA-0116031  Date : 06/10/2017\nGoods sold are not Returnable & Refundable\nTHANK YOU FOR YOUR PATRONAGE  PLEASE COME AGAIN.\nTERIMA KASIH  SILA DATANG LAGI\n** PLEASE KEEP THIS RECEIPT FOR PROVE OF\nPURCHASE DATE FOR I.T PRODUCT WARRANTY\nPURPOSE **\nFollow us in Facebook : Sanyu.Stationery",
+      "warnings": [
+        "subtotal is missing.",
+        "total is missing."
+      ],
+      "confidence": "low",
+      "created_at": "2025-12-04T05:53:42",
+      "raw_subtotal_text": null,
+      "raw_total_text": null,
+      "raw_tax_text": null,
+      "low_confidence": true,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Missing or unclear numeric fields.",
+      "status": "ok",
+      "original_filename": "297.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:53:35.242551",
+  "finished_at": "2025-12-04T05:53:42.507668",
+  "processing_time_seconds": 7.265117
+}

@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receipt Parser - Upload Multiple Receipts</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .upload-area {
+            border: 2px dashed #ccc;
+            border-radius: 10px;
+            padding: 40px;
+            text-align: center;
+            margin: 20px 0;
+            background-color: #fafafa;
+            cursor: pointer;
+        }
+        .upload-area.dragover {
+            border-color: #4CAF50;
+            background-color: #e8f5e9;
+        }
+        input[type="file"] {
+            display: none;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        button:disabled {
+            background-color: #ccc;
+            cursor: not-allowed;
+        }
+        .file-list {
+            margin: 20px 0;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+        }
+        .file-item {
+            padding: 5px;
+            margin: 5px 0;
+        }
+        .results {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #e8f5e9;
+            border-radius: 5px;
+            display: none;
+        }
+        .error {
+            background-color: #ffebee;
+            color: #c62828;
+        }
+        .loading {
+            text-align: center;
+            padding: 20px;
+        }
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #4CAF50;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        pre {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 20px;
+            border-radius: 5px;
+            overflow-x: auto;
+            max-height: 600px;
+            overflow-y: auto;
+            text-align: left;
+            direction: ltr;
+            font-size: 12px;
+        }
+        .receipt-block {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+        .receipt-block h3 {
+            margin-top: 0;
+            color: #333;
+            border-bottom: 2px solid #4CAF50;
+            padding-bottom: 10px;
+        }
+        .warning {
+            color: #ff9800;
+            font-weight: bold;
+        }
+        .valid {
+            color: #4CAF50;
+        }
+        .invalid {
+            color: #f44336;
+        }
+        .summary {
+            background-color: #f0f7ff;
+            padding: 12px;
+            border-radius: 5px;
+            margin: 10px 0;
+            border-left: 4px solid #2196F3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Receipt Parser</h1>
+        <p style="text-align: center; color: #666;">Upload multiple receipt images and parse them using OpenAI Vision</p>
+        
+        <div style="margin: 20px 0; text-align: center;">
+            <label for="phoneInput" style="display: block; margin-bottom: 8px; font-weight: bold;">Phone Number (for user identification):</label>
+            <input 
+                type="text" 
+                id="phoneInput" 
+                placeholder="+15551234567 or 15551234567" 
+                style="padding: 10px; width: 300px; border: 1px solid #ccc; border-radius: 5px; font-size: 16px;"
+                value="+15551234567"
+            >
+            <p style="color: #666; font-size: 12px; margin-top: 5px;">Required for API calls</p>
+        </div>
+        
+        <div class="upload-area" id="uploadArea">
+            <p>Drag files here or click to select</p>
+            <input type="file" id="fileInput" multiple accept="image/*">
+            <p style="color: #666; font-size: 14px; margin-top: 10px;">
+                You can select multiple files at once (Ctrl+Click or Cmd+Click)
+            </p>
+        </div>
+        
+        <div id="fileList" class="file-list" style="display: none;">
+            <strong>Selected files:</strong>
+            <div id="fileItems"></div>
+        </div>
+        
+        <div style="text-align: center;">
+            <button id="uploadBtn" onclick="uploadFiles()" disabled>Upload Files</button>
+            <button onclick="clearFiles()">Clear</button>
+        </div>
+        
+        <div id="loading" class="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Processing files...</p>
+        </div>
+        
+        <div id="results" class="results"></div>
+    </div>
+
+    <script>
+        const fileInput = document.getElementById('fileInput');
+        const uploadArea = document.getElementById('uploadArea');
+        const fileList = document.getElementById('fileList');
+        const fileItems = document.getElementById('fileItems');
+        const uploadBtn = document.getElementById('uploadBtn');
+        const results = document.getElementById('results');
+        const loading = document.getElementById('loading');
+        
+        let selectedFiles = [];
+
+        // File input change
+        fileInput.addEventListener('change', function(e) {
+            handleFiles(e.target.files);
+        });
+
+        // Drag and drop
+        uploadArea.addEventListener('dragover', function(e) {
+            e.preventDefault();
+            uploadArea.classList.add('dragover');
+        });
+
+        uploadArea.addEventListener('dragleave', function(e) {
+            e.preventDefault();
+            uploadArea.classList.remove('dragover');
+        });
+
+        uploadArea.addEventListener('drop', function(e) {
+            e.preventDefault();
+            uploadArea.classList.remove('dragover');
+            handleFiles(e.dataTransfer.files);
+        });
+
+        // Click on upload area to trigger file input
+        uploadArea.addEventListener('click', function(e) {
+            if (e.target !== fileInput) {
+                fileInput.click();
+            }
+        });
+
+        function handleFiles(files) {
+            selectedFiles = Array.from(files);
+            updateFileList();
+            uploadBtn.disabled = selectedFiles.length === 0;
+        }
+
+        function updateFileList() {
+            if (selectedFiles.length === 0) {
+                fileList.style.display = 'none';
+                return;
+            }
+
+            fileList.style.display = 'block';
+            fileItems.innerHTML = '';
+            selectedFiles.forEach((file, index) => {
+                const item = document.createElement('div');
+                item.className = 'file-item';
+                item.innerHTML = `${index + 1}. ${file.name} (${(file.size / 1024).toFixed(2)} KB)`;
+                fileItems.appendChild(item);
+            });
+        }
+
+        function clearFiles() {
+            selectedFiles = [];
+            fileInput.value = '';
+            updateFileList();
+            uploadBtn.disabled = true;
+            results.style.display = 'none';
+        }
+
+        async function uploadFiles() {
+            if (selectedFiles.length === 0) {
+                alert('Please select files to upload');
+                return;
+            }
+
+            const phoneInput = document.getElementById('phoneInput');
+            const phoneNumber = phoneInput.value.trim();
+            if (!phoneNumber || phoneNumber.length < 5) {
+                alert('Please enter a valid phone number (at least 5 digits)');
+                return;
+            }
+
+            loading.style.display = 'block';
+            results.style.display = 'none';
+            uploadBtn.disabled = true;
+
+            try {
+                const formData = new FormData();
+                selectedFiles.forEach(file => {
+                    formData.append('files', file);
+                });
+
+                // Try new endpoint first (with phone header)
+                const response = await fetch('/api/receipts/parse', {
+                    method: 'POST',
+                    headers: {
+                        'X-User-Phone': phoneNumber
+                    },
+                    body: formData
+                });
+
+                if (!response.ok) {
+                    const errorData = await response.json();
+                    throw new Error(errorData.detail || `HTTP error! status: ${response.status}`);
+                }
+
+                const data = await response.json();
+                displayResults(data);
+            } catch (error) {
+                displayError(error.message);
+            } finally {
+                loading.style.display = 'none';
+                uploadBtn.disabled = false;
+            }
+        }
+
+        function displayResults(receipts) {
+            results.className = 'results';
+            results.style.display = 'block';
+            
+            let html = `<h2>Parsing Results</h2>`;
+            html += `<p><strong>Total receipts parsed:</strong> ${receipts.length}</p>`;
+            
+            receipts.forEach((receipt, index) => {
+                // Compute summary fields
+                const itemCount = receipt.items ? receipt.items.length : 0;
+
+                // Handle both old and new schema formats
+                const dateTime =
+                    receipt.purchase_date ||
+                    receipt.purchase_datetime ||
+                    [receipt.date, receipt.time].filter(Boolean).join(' ') ||
+                    'Unknown date/time';
+
+                const totalStr =
+                    (receipt.total_amount !== null && receipt.total_amount !== undefined)
+                        ? Number(receipt.total_amount).toFixed(2)
+                        : (receipt.total !== null && receipt.total !== undefined)
+                        ? Number(receipt.total).toFixed(2)
+                        : 'Unknown total';
+
+                let paymentSummary = 'Unknown payment method';
+                if (receipt.payments && receipt.payments.length > 0) {
+                    const p = receipt.payments[0];
+                    const parts = [];
+                    if (p.method) parts.push(p.method);
+                    if (p.card_type) parts.push(p.card_type);
+                    if (p.last4) parts.push('****' + p.last4);
+                    paymentSummary = parts.join(' ');
+                }
+
+                const merchant = receipt.merchant_name || 'Unknown merchant';
+                const currency = receipt.currency || '';
+
+                html += `<div class="receipt-block">`;
+                html += `<h3>Receipt ${index + 1}${receipt.id ? ` (ID: ${receipt.id})` : ''}</h3>`;
+                
+                // Summary paragraph
+                html += `<div class="summary">`;
+                html += `<p><strong>Summary:</strong> `;
+                html += `${merchant}, `;
+                html += `${dateTime}, `;
+                html += `Items: ${itemCount}, `;
+                html += `Total: ${totalStr} ${currency}, `;
+                if (receipt.category) {
+                    html += `Category: ${receipt.category}, `;
+                }
+                html += `Payment: ${paymentSummary}`;
+                html += `</p>`;
+                html += `</div>`;
+                
+                // Status (only for old schema)
+                if (receipt.valid !== undefined) {
+                    const statusClass = receipt.valid ? 'valid' : 'invalid';
+                    html += `<p><strong>Status:</strong> <span class="${statusClass}">${receipt.valid ? 'Valid' : 'Invalid'}</span></p>`;
+                }
+                
+                if (receipt.confidence !== null && receipt.confidence !== undefined) {
+                    html += `<p><strong>Confidence:</strong> ${(receipt.confidence * 100).toFixed(1)}%</p>`;
+                }
+                
+                // Warnings (only for old schema)
+                if (receipt.warnings && receipt.warnings.length > 0) {
+                    html += `<div class="warning">`;
+                    html += `<strong>Warnings:</strong><ul>`;
+                    receipt.warnings.forEach(warning => {
+                        html += `<li>${warning}</li>`;
+                    });
+                    html += `</ul></div>`;
+                }
+                
+                // Merchant info
+                if (receipt.merchant_name) {
+                    html += `<p><strong>Merchant:</strong> ${receipt.merchant_name}</p>`;
+                }
+                if (receipt.merchant_address) {
+                    html += `<p><strong>Address:</strong> ${receipt.merchant_address}</p>`;
+                }
+                if (receipt.purchase_date) {
+                    html += `<p><strong>Purchase Date:</strong> ${receipt.purchase_date}</p>`;
+                } else if (receipt.date || receipt.time) {
+                    html += `<p><strong>Date/Time:</strong> ${receipt.date || ''} ${receipt.time || ''}</p>`;
+                }
+                if (receipt.currency) {
+                    html += `<p><strong>Currency:</strong> ${receipt.currency}</p>`;
+                }
+                if (receipt.category) {
+                    html += `<p><strong>Category:</strong> ${receipt.category}</p>`;
+                }
+                
+                // Items
+                if (receipt.items && receipt.items.length > 0) {
+                    html += `<h4>Items (${receipt.items.length}):</h4>`;
+                    html += `<table style="width: 100%; border-collapse: collapse;">`;
+                    html += `<tr><th style="text-align: left; padding: 8px; border-bottom: 1px solid #ddd;">Description</th>`;
+                    html += `<th style="text-align: right; padding: 8px; border-bottom: 1px solid #ddd;">Qty</th>`;
+                    html += `<th style="text-align: right; padding: 8px; border-bottom: 1px solid #ddd;">Unit Price</th>`;
+                    html += `<th style="text-align: right; padding: 8px; border-bottom: 1px solid #ddd;">Line Total</th></tr>`;
+                    
+                    receipt.items.forEach(item => {
+                        html += `<tr>`;
+                        html += `<td style="padding: 8px;">${item.description}</td>`;
+                        html += `<td style="text-align: right; padding: 8px;">${item.qty !== null ? item.qty : '-'}</td>`;
+                        html += `<td style="text-align: right; padding: 8px;">${item.unit_price !== null ? item.unit_price.toFixed(2) : '-'}</td>`;
+                        html += `<td style="text-align: right; padding: 8px;">${item.line_total !== null ? item.line_total.toFixed(2) : '-'}</td>`;
+                        html += `</tr>`;
+                    });
+                    html += `</table>`;
+                }
+                
+                // Totals (handle both old and new schema)
+                const hasTotals = receipt.subtotal !== null || receipt.tax !== null || 
+                                 receipt.service_charge !== null || receipt.total !== null ||
+                                 receipt.total_amount !== null;
+                if (hasTotals) {
+                    html += `<h4>Totals:</h4>`;
+                    html += `<ul>`;
+                    if (receipt.subtotal !== null && receipt.subtotal !== undefined) {
+                        html += `<li><strong>Subtotal:</strong> ${receipt.subtotal.toFixed(2)}</li>`;
+                    }
+                    if (receipt.tax !== null && receipt.tax !== undefined) {
+                        html += `<li><strong>Tax:</strong> ${receipt.tax.toFixed(2)}</li>`;
+                    }
+                    if (receipt.service_charge !== null && receipt.service_charge !== undefined) {
+                        html += `<li><strong>Service Charge:</strong> ${receipt.service_charge.toFixed(2)}</li>`;
+                    }
+                    if (receipt.total_amount !== null && receipt.total_amount !== undefined) {
+                        html += `<li><strong>Total:</strong> ${receipt.total_amount.toFixed(2)}</li>`;
+                    } else if (receipt.total !== null && receipt.total !== undefined) {
+                        html += `<li><strong>Total:</strong> ${receipt.total.toFixed(2)}</li>`;
+                    }
+                    html += `</ul>`;
+                }
+                
+                // Payments
+                if (receipt.payments && receipt.payments.length > 0) {
+                    html += `<h4>Payments:</h4>`;
+                    html += `<ul>`;
+                    receipt.payments.forEach(payment => {
+                        html += `<li>`;
+                        if (payment.method) html += `Method: ${payment.method}`;
+                        if (payment.amount !== null) html += `, Amount: ${payment.amount.toFixed(2)}`;
+                        if (payment.last4) html += `, Last 4: ${payment.last4}`;
+                        if (payment.card_type) html += `, Card Type: ${payment.card_type}`;
+                        html += `</li>`;
+                    });
+                    html += `</ul>`;
+                }
+                
+                html += `</div>`;
+            });
+            
+            // JSON output
+            html += `<h2>JSON Output</h2>`;
+            html += `<button onclick="downloadJSON()" style="margin-bottom: 10px; background-color: #2196F3; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;">Download JSON</button>`;
+            html += `<pre id="jsonOutput">${JSON.stringify(receipts, null, 2)}</pre>`;
+            
+            results.innerHTML = html;
+            
+            // Store data for download
+            window.jsonData = receipts;
+            
+            // Scroll to results
+            results.scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        function downloadJSON() {
+            if (!window.jsonData) return;
+            
+            const jsonStr = JSON.stringify(window.jsonData, null, 2);
+            const blob = new Blob([jsonStr], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'receipts_result.json';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        function displayError(message) {
+            results.className = 'results error';
+            results.style.display = 'block';
+            results.innerHTML = `<h2>Error:</h2><p>${message}</p>`;
+        }
+    </script>
+</body>
+</html>
+

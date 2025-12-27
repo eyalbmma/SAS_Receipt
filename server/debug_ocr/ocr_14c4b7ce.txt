@@ -1,0 +1,70 @@
+A06058
+OLD TOWN WHITE COFFE
+EXQUISITE GARDEN SDN BHO
+(JM 809642-A)
+LOT NO R134, Siant Hypermarket Plentong
+No3. Jalan Masa: Lama
+81750 Masal. Johor Bahru
+TEL : +607-3536960
+OUTLET: JII GIANT PLENTONG
+WAAX OCER
+GST 1D:000750002176
+2 COUNTERI
+4004 ANICA
+Check:21063
+Cover:1
+03 Jun 18 03:07:32 PM
+Table:63 / 1
+----- Oine In
+1
+SM2 Soup Pan Mee
+10.90 S
+1
+STB
+12.97 S
+1
+SM8 Sp Nod Specia
+S
+1
+WCI (C) C
+S
+1
+VA9 French Fries Bkt
+4.15 S
+Total:
+28.02
+Rounding:
+0.02-
+Total:
+28.00
+Subtotal:
+25.47
+10% Srv Chg
+2.55
+GST INCLUSIVE
+0.00
+Total:
+28.02
+Rounding
+0.02-
+Total:
+28.00
+Paid:
+100.00
+CASH
+100.00
+Change Due:
+72.00
+---4003 CLOSED 03 Jun 18 03:34:54 PM--
+THANK YOU
+PLEASE COME AGAIN
+GST o% included in total
+GSTSummarY
+Amount(RM)
+GST(RM)
+S=GST @0%:
+28.02
+0.00
+Z=GST @O%:
+0.00
+0.00

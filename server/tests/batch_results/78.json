@@ -1,0 +1,55 @@
+{
+  "receipts": [
+    {
+      "id": 26,
+      "merchant_name": "KEDAI BUKU NEW ACHEIVERS",
+      "purchase_date": "2017-12-28T00:00:00",
+      "date_raw": "28/12/2017",
+      "parsed_date": "2017-12-28T00:00:00",
+      "total_amount": 38.15,
+      "currency": "RM",
+      "category": null,
+      "items": [
+        {
+          "description": "SR: CRE ASTAR LAMINATING FILM A4 100STS",
+          "qty": 1.0,
+          "unit_price": 40.0,
+          "line_total": 42.4,
+          "original_line": null,
+          "low_confidence": null
+        }
+      ],
+      "raw_text": "KEDAI BUKU NEW ACHEIVERS\n(CO NO. SA0345444-K)\nNO. 12 & 14, JALAN JINJANG 27/54\nTAMAN ALAM MEGAH, SEKSYEN 27\n40400 SHAH ALAM, SELANGOR D. E.\nTEL : 603-51910643 FAX : 603-51910643\nGST NO : 001729572864\n\nFULL TAX INVOICE\nBill To :\n\nReceipt #: CS00310146\nSalesperson:\nCashier: USER\nDate: 28/12/2017\nTime: 10:50:00\n\nItem\tQty\tRSP\t(RGST)\t(GST)\tAmount\n9555078912508\t1\t40.00\t42.16\t42.40\nSR: CRE ASTAR LAMINATING FILM A4 100STS\nTOT QTY: 1\n\n(Excluded GST) Sub Total : 40.00\nDiscount : 4.00\nTotal GST : 2.16\nRounding : -0.01\nTotal : 38.15\nCASH : 50.00\nChange : 11.85\n\nGST SUMMARY\nTax Code\t%\tAmount\tGST\nSR\t6\t36.00\t2.16\nTotal : 36.00\t2.16\n\nGOODS SOLD ARE NOT RETURNABLE,\nTHANK YOU.",
+      "warnings": [
+        "items_sum_inconsistent_with_total: items_sum=42.40, total=38.15",
+        "Additional fee or tax may be present (e.g., value not detected).",
+        "items_sum_inconsistent_with_subtotal: items_sum=42.4, subtotal=40.0",
+        "Inconsistent item total for 'SR: CRE ASTAR LAMINATING FILM A4 100STS': line_total (42.4) != qty * unit_price (40.0).",
+        "subtotal (40.0) inconsistent with sum of item line_totals (42.40).",
+        "total (38.15) inconsistent with subtotal + tax + service_charge (42.16)."
+      ],
+      "confidence": "low",
+      "created_at": "2025-12-04T05:54:46",
+      "raw_subtotal_text": "(Excluded GST) Sub Total : 40.00",
+      "raw_total_text": "Total : 38.15",
+      "raw_tax_text": "Total GST : 2.16",
+      "low_confidence": true,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Item totals are inconsistent with receipt total.",
+      "status": "ok",
+      "original_filename": "78.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:54:31.165964",
+  "finished_at": "2025-12-04T05:54:46.047853",
+  "processing_time_seconds": 14.881889
+}

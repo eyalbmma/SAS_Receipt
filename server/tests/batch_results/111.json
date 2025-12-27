@@ -1,0 +1,59 @@
+{
+  "receipts": [
+    {
+      "id": 6,
+      "merchant_name": "99 SPEED MART S/B (519537-X)",
+      "purchase_date": "2018-03-31T00:00:00",
+      "date_raw": "31-03-18",
+      "parsed_date": "2018-03-31T00:00:00",
+      "total_amount": 4.0,
+      "currency": "RM",
+      "category": null,
+      "items": [
+        {
+          "description": "503 100 PLUS CAN 325ML (ICE) RM1.49 s",
+          "qty": 0.0,
+          "unit_price": 0.0,
+          "line_total": 0.0,
+          "original_line": "503 100 PLUS CAN 325ML (ICE) RM1.49 s",
+          "low_confidence": false
+        },
+        {
+          "description": "501 MALTA CAN 320ML (ICE) RM2.50 s",
+          "qty": 0.0,
+          "unit_price": 0.0,
+          "line_total": 0.0,
+          "original_line": "501 MALTA CAN 320ML (ICE) RM2.50 s",
+          "low_confidence": false
+        }
+      ],
+      "raw_text": "99 SPEED MART S/B (519537-X)\nLOT P.T. 2B11, JALAN ANGSA,\nTAMAN BERKELEY\n41150 KLANG, SELANGOR\n1317-TRILLIUM SG BESI\nGST ID, NO : 000181747712\n\nINVOICE NO : 18353/102/T0311\n\n04:06PM\n570842\n31-03-18\n\n503 100 PLUS CAN 325ML (ICE) RM1.49 s\n501 MALTA CAN 320ML (ICE) RM2.50 s\n\nTotal Sales (Inclusive GST) RM 3.99\nRounding Adjustment RM .01\nRounding RM 4.00\nCASH RM 10.00\nCHANGE RM 6.00\n\nGST Summary  Amount(RM)    Tax(RM)\ns = 6/%\n3.77\n.22\n\nThank You. Please come again\nKeep the invoice for applicable returns",
+      "warnings": [
+        "items_sum_inconsistent_with_subtotal: items_sum=0.0, subtotal=3.99",
+        "total is missing."
+      ],
+      "confidence": "low",
+      "created_at": "2025-12-04T05:47:20",
+      "raw_subtotal_text": "Total Sales (Inclusive GST) RM 3.99",
+      "raw_total_text": "Rounding RM 4.00",
+      "raw_tax_text": "Amount(RM) 3.77 Tax(RM) .22",
+      "low_confidence": true,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Item totals are inconsistent with receipt total.",
+      "status": "ok",
+      "original_filename": "111.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:47:06.169667",
+  "finished_at": "2025-12-04T05:47:20.567837",
+  "processing_time_seconds": 14.39817
+}

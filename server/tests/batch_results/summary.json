@@ -1,0 +1,342 @@
+[
+  {
+    "filename": "11.jpg",
+    "status": "OK",
+    "items_sum": 70.78,
+    "total": 160.17,
+    "warnings": [
+      "items_sum_inconsistent_with_total: items_sum=70.78, total=160.17",
+      "items_sum_inconsistent_with_subtotal: items_sum=70.78, subtotal=149.78",
+      "subtotal_plus_tax_inconsistent_with_total: subtotal=149.78, tax=9.01, total=160.17",
+      "subtotal (149.78) inconsistent with sum of item line_totals (70.78).",
+      "total (160.17) inconsistent with subtotal + tax + service_charge (158.79).",
+      "Items total is inconsistent with printed total (items_sum=70.78, total=160.17, ratio=2.26)."
+    ],
+    "low_confidence": true
+  },
+  {
+    "filename": "111.jpg",
+    "status": "OK",
+    "items_sum": 0.0,
+    "total": 4.0,
+    "warnings": [
+      "items_sum_inconsistent_with_subtotal: items_sum=0.0, subtotal=3.99",
+      "total is missing."
+    ],
+    "low_confidence": true
+  },
+  {
+    "filename": "125.jpg",
+    "status": "OK",
+    "items_sum": 673.99,
+    "total": 674.0,
+    "warnings": [
+      "Inconsistent item total for 'CROWN'S POWER PWD DETERGENT 5KG 1 x 11.50 (Disc: 1.60)': line_total (9.9) != qty * unit_price (11.5).",
+      "Unable to parse date; format unclear."
+    ],
+    "low_confidence": false
+  },
+  {
+    "filename": "132.jpg",
+    "status": "OK",
+    "items_sum": 40.8,
+    "total": 40.8,
+    "warnings": [
+      "Additional fee or tax may be present (e.g., value not detected).",
+      "items_sum_inconsistent_with_subtotal: items_sum=40.8, subtotal=38.49",
+      "Inconsistent item total for 'HD 32 X40 1kg': line_total (22.0) != qty * unit_price (20.76).",
+      "Inconsistent item total for 'GB3648-GARBAGE BAG 36x48 1X15': line_total (18.8) != qty * unit_price (17.74).",
+      "Unable to parse date; format unclear."
+    ],
+    "low_confidence": true
+  },
+  {
+    "filename": "138.jpg",
+    "status": "OK",
+    "items_sum": 32.08,
+    "total": 30.5,
+    "warnings": [
+      "items_sum_inconsistent_with_total: items_sum=32.08, total=30.50",
+      "items_sum_inconsistent_with_subtotal: items_sum=32.08, subtotal=30.48",
+      "subtotal_plus_tax_inconsistent_with_total: subtotal=30.48, tax=1.73, total=30.5",
+      "Inconsistent item total for 'PLASTIC RULER 20CM -': line_total (-0.8) != qty * unit_price (0.0).",
+      "Inconsistent item total for 'PB SHT/P 11H A4 50'S': line_total (16.9) != qty * unit_price (0.0).",
+      "subtotal (30.48) inconsistent with sum of item line_totals (32.08).",
+      "total (30.5) inconsistent with subtotal + tax + service_charge (32.21)."
+    ],
+    "low_confidence": true
+  },
+  {
+    "filename": "140.jpg",
+    "status": "OK",
+    "items_sum": 13.5,
+    "total": 12.15,
+    "warnings": [
+      "items_sum_inconsistent_with_total: items_sum=13.50, total=12.15",
+      "items_sum_inconsistent_with_subtotal: items_sum=13.5, subtotal=12.15",
+      "subtotal_plus_tax_inconsistent_with_total: subtotal=12.15, tax=0.69, total=12.15",
+      "subtotal (12.15) inconsistent with sum of item line_totals (13.50).",
+      "total (12.15) inconsistent with subtotal + tax + service_charge (12.84)."
+    ],
+    "low_confidence": true
+  },
+  {
+    "filename": "15.jpg",
+    "status": "OK",
+    "items_sum": 46.0,
+    "total": 53.0,
+    "warnings": [
+      "items_sum_inconsistent_with_total: items_sum=46.00, total=53.00",
+      "Additional fee or tax may be present (e.g., value not detected).",
+      "backfilled_unit_price_for_GARLIC CHAHAN @ [T 6.00 SR]: qty=1.0, line_total=6.00, unit_price=6.00",
+      "total (53.0) inconsistent with subtotal + tax + service_charge (49.00).",
+      "Unable to parse date; format unclear."
+    ],
+    "low_confidence": true
+  },
+  {
+    "filename": "169.jpg",
+    "status": "OK",
+    "items_sum": 47.15,
+    "total": 47.15,
+    "warnings": [
+      "subtotal_plus_tax_inconsistent_with_total: subtotal=47.15, tax=2.67, total=47.15",
+      "Missing line_total for item: 1 Coke NO Ice",
+      "Missing line_total for item: 1 Fries",
+      "Missing line_total for item: 1 L Fries",
+      "Missing line_total for item: 1 Honey Mustard Sauce",
+      "Missing line_total for item: 1 French Cheese Sauce",
+      "Missing line_total for item: 1 Coke NO Ice",
+      "Missing line_total for item: 1 L Fries",
+      "total (47.15) inconsistent with subtotal + tax + service_charge (49.82)."
+    ],
+    "low_confidence": true
+  },
+  {
+    "filename": "200.jpg",
+    "status": "OK",
+    "items_sum": 0.6,
+    "total": 55.14,
+    "warnings": [
+      "items_sum_inconsistent_with_total: items_sum=0.60, total=55.14",
+      "items_sum_inconsistent_with_subtotal: items_sum=0.6, subtotal=22.28",
+      "subtotal_plus_tax_inconsistent_with_total: subtotal=22.28, tax=1.34, total=55.14",
+      "Inconsistent item total for 'O.C WHITE': line_total (8.52) != qty * unit_price (10.65).",
+      "Inconsistent item total for 'WHOLEMEAL': line_total (11.12) != qty * unit_price (13.9).",
+      "Inconsistent item total for 'CR-CHOCLT': line_total (-4.32) != qty * unit_price (4.32).",
+      "Inconsistent item total for 'TWIG-CHOC': line_total (-26.6) != qty * unit_price (26.6).",
+      "subtotal (22.28) inconsistent with sum of item line_totals (0.60).",
+      "total (55.14) inconsistent with subtotal + tax + service_charge (23.62).",
+      "Items total is inconsistent with printed total (items_sum=0.60, total=55.14, ratio=91.90)."
+    ],
+    "low_confidence": true
+  },
+  {
+    "filename": "207.jpg",
+    "status": "OK",
+    "items_sum": 28.4,
+    "total": 23.35,
+    "warnings": [
+      "items_sum_inconsistent_with_total: items_sum=28.40, total=23.35",
+      "Additional fee or tax may be present (e.g., value not detected).",
+      "items_sum_inconsistent_with_subtotal: items_sum=28.4, subtotal=17.05",
+      "Inconsistent item total for 'WF-EGG. V': line_total (-11.33) != qty * unit_price (11.33).",
+      "subtotal (17.05) inconsistent with sum of item line_totals (28.40).",
+      "total (23.35) inconsistent with subtotal + tax + service_charge (17.40)."
+    ],
+    "low_confidence": true
+  },
+  {
+    "filename": "210.jpg",
+    "status": "OK",
+    "items_sum": 53.98,
+    "total": 43.36,
+    "warnings": [
+      "items_sum_inconsistent_with_total: items_sum=53.98, total=43.36",
+      "items_sum_inconsistent_with_subtotal: items_sum=53.98, subtotal=18.84",
+      "subtotal_plus_tax_inconsistent_with_total: subtotal=18.84, tax=1.14, total=43.36",
+      "Inconsistent item total for 'O.C. WHITE': line_total (0.0) != qty * unit_price (4.26).",
+      "Inconsistent item total for 'CR-CORN': line_total (17.28) != qty * unit_price (21.6).",
+      "subtotal (18.84) inconsistent with sum of item line_totals (53.98).",
+      "total (43.36) inconsistent with subtotal + tax + service_charge (19.98)."
+    ],
+    "low_confidence": true
+  },
+  {
+    "filename": "213.jpg",
+    "status": "OK",
+    "items_sum": 47.97,
+    "total": 48.57,
+    "warnings": [
+      "items_sum_inconsistent_with_total: items_sum=47.97, total=48.57",
+      "items_sum_inconsistent_with_subtotal: items_sum=47.97, subtotal=37.89",
+      "subtotal_plus_tax_inconsistent_with_total: subtotal=37.89, tax=0.6, total=48.57",
+      "Inconsistent item total for 'O.C JUMBO': line_total (5.94) != qty * unit_price (20.79).",
+      "Inconsistent item total for 'CR-VANILLA': line_total (-5.76) != qty * unit_price (5.76).",
+      "Inconsistent item total for 'CR-CORN': line_total (8.64) != qty * unit_price (2.16).",
+      "subtotal (37.89) inconsistent with sum of item line_totals (47.97).",
+      "total (48.57) inconsistent with subtotal + tax + service_charge (38.49)."
+    ],
+    "low_confidence": true
+  },
+  {
+    "filename": "222.jpg",
+    "status": "OK",
+    "items_sum": 41.32,
+    "total": 42.25,
+    "warnings": [
+      "items_sum_inconsistent_with_total: items_sum=41.32, total=42.25",
+      "items_sum_inconsistent_with_subtotal: items_sum=41.32, subtotal=25.96",
+      "subtotal_plus_tax_inconsistent_with_total: subtotal=25.96, tax=0.93, total=42.25",
+      "Inconsistent item total for 'WHOLEMEAL': line_total (5.56) != qty * unit_price (11.12).",
+      "Inconsistent item total for 'BUN-SBITS': line_total (-5.04) != qty * unit_price (5.04).",
+      "subtotal (25.96) inconsistent with sum of item line_totals (41.32).",
+      "total (42.25) inconsistent with subtotal + tax + service_charge (26.89)."
+    ],
+    "low_confidence": true
+  },
+  {
+    "filename": "242.jpg",
+    "status": "OK",
+    "items_sum": 71.6,
+    "total": 71.6,
+    "warnings": [
+      "subtotal_plus_tax_inconsistent_with_total: subtotal=71.6, tax=4.05, total=71.6",
+      "total (71.6) inconsistent with subtotal + tax + service_charge (75.65)."
+    ],
+    "low_confidence": true
+  },
+  {
+    "filename": "243.jpg",
+    "status": "OK",
+    "items_sum": 29.1,
+    "total": 6.0,
+    "warnings": [
+      "items_sum_inconsistent_with_subtotal: items_sum=29.1, subtotal=79.3",
+      "subtotal_plus_tax_inconsistent_with_total: subtotal=79.3, tax=1.64, total=6.0",
+      "subtotal (79.3) inconsistent with sum of item line_totals (29.10).",
+      "total is missing.",
+      "Unable to parse date; format unclear."
+    ],
+    "low_confidence": true
+  },
+  {
+    "filename": "280.jpg",
+    "status": "OK",
+    "items_sum": 7.3,
+    "total": 7.3,
+    "warnings": [
+      "total (7.3) inconsistent with subtotal + tax + service_charge (7.71).",
+      "Unable to parse date; format unclear."
+    ],
+    "low_confidence": false
+  },
+  {
+    "filename": "283.jpg",
+    "status": "OK",
+    "items_sum": 7.8,
+    "total": 7.8,
+    "warnings": [
+      "total (7.8) inconsistent with subtotal + tax + service_charge (8.24).",
+      "Unable to parse date; format unclear."
+    ],
+    "low_confidence": false
+  },
+  {
+    "filename": "284.jpg",
+    "status": "OK",
+    "items_sum": 8.2,
+    "total": 8.2,
+    "warnings": [
+      "total ($8.20) inconsistent with subtotal + tax + service_charge (8.66).",
+      "Unable to parse date; format unclear."
+    ],
+    "low_confidence": false
+  },
+  {
+    "filename": "290.jpg",
+    "status": "OK",
+    "items_sum": 8.7,
+    "total": 8.7,
+    "warnings": [
+      "total (8.7) inconsistent with subtotal + tax + service_charge (9.19)."
+    ],
+    "low_confidence": false
+  },
+  {
+    "filename": "297.jpg",
+    "status": "OK",
+    "items_sum": 0.0,
+    "total": null,
+    "warnings": [
+      "subtotal is missing.",
+      "total is missing."
+    ],
+    "low_confidence": true
+  },
+  {
+    "filename": "342.jpg",
+    "status": "OK",
+    "items_sum": 0.0,
+    "total": null,
+    "warnings": [
+      "Inconsistent item total for 'Teh (B)': line_total (0.0) != qty * unit_price (4.0).",
+      "subtotal is missing.",
+      "total is missing.",
+      "Unable to parse date; format unclear."
+    ],
+    "low_confidence": false
+  },
+  {
+    "filename": "41.jpg",
+    "status": "NO_RECEIPTS",
+    "items_sum": null,
+    "total": null,
+    "warnings": [],
+    "low_confidence": null
+  },
+  {
+    "filename": "78.jpg",
+    "status": "OK",
+    "items_sum": 42.4,
+    "total": 38.15,
+    "warnings": [
+      "items_sum_inconsistent_with_total: items_sum=42.40, total=38.15",
+      "Additional fee or tax may be present (e.g., value not detected).",
+      "items_sum_inconsistent_with_subtotal: items_sum=42.4, subtotal=40.0",
+      "Inconsistent item total for 'SR: CRE ASTAR LAMINATING FILM A4 100STS': line_total (42.4) != qty * unit_price (40.0).",
+      "subtotal (40.0) inconsistent with sum of item line_totals (42.40).",
+      "total (38.15) inconsistent with subtotal + tax + service_charge (42.16)."
+    ],
+    "low_confidence": true
+  },
+  {
+    "filename": "79.jpg",
+    "status": "OK",
+    "items_sum": 94.62,
+    "total": 94.6,
+    "warnings": [
+      "Additional fee or tax may be present (e.g., value not detected).",
+      "items_sum_inconsistent_with_subtotal: items_sum=94.62, subtotal=89.26",
+      "Inconsistent item total for 'SR: CABLE LUG 50MM(M10)': line_total (15.12) != qty * unit_price (14.3).",
+      "Inconsistent item total for 'SR: CRIMPING TOOL, HS-38, 5.5MM - 38MM': line_total (79.5) != qty * unit_price (75.0)."
+    ],
+    "low_confidence": true
+  },
+  {
+    "filename": "80.jpg",
+    "status": "OK",
+    "items_sum": 35.91,
+    "total": 48.0,
+    "warnings": [
+      "items_sum_inconsistent_with_total: items_sum=35.91, total=48.00",
+      "Additional fee or tax may be present (e.g., value not detected).",
+      "items_sum_inconsistent_with_subtotal: items_sum=35.91, subtotal=45.28",
+      "Inconsistent item total for 'ION ENVELOPE 4X9 WINDOW 20.S': line_total (10.18) != qty * unit_price (9.6).",
+      "Inconsistent item total for 'SEASONSHARD COVER BOOK 3007': line_total (8.37) != qty * unit_price (7.9).",
+      "Inconsistent item total for 'RWT HARDcover FOOLSCAP 300.S 2613B': line_total (8.68) != qty * unit_price (8.19).",
+      "Inconsistent item total for 'SHARPIE FINE PERMANENT MARKER': line_total (8.68) != qty * unit_price (8.19)."
+    ],
+    "low_confidence": true
+  }
+]

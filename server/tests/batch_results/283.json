@@ -1,0 +1,83 @@
+{
+  "receipts": [
+    {
+      "id": 21,
+      "merchant_name": "UNIHAPKA INTERNATIONAL SDN BHD",
+      "purchase_date": null,
+      "date_raw": "11 May 2018 18:54",
+      "parsed_date": null,
+      "total_amount": 7.8,
+      "currency": "$",
+      "category": null,
+      "items": [
+        {
+          "description": "SR I0010000056-Fried Noodle (S)",
+          "qty": 1.0,
+          "unit_price": 2.0,
+          "line_total": 2.0,
+          "original_line": "$2.00  1  $2.00",
+          "low_confidence": false
+        },
+        {
+          "description": "SR I00100000004- Egg",
+          "qty": 1.0,
+          "unit_price": 1.1,
+          "line_total": 1.1,
+          "original_line": "$1.10  1  $1.10",
+          "low_confidence": false
+        },
+        {
+          "description": "SR I0010000015- Vegetable",
+          "qty": 1.0,
+          "unit_price": 1.1,
+          "line_total": 1.1,
+          "original_line": "$1.10  1  $1.10",
+          "low_confidence": false
+        },
+        {
+          "description": "SR I00100000001- Chicken",
+          "qty": 1.0,
+          "unit_price": 2.7,
+          "line_total": 2.7,
+          "original_line": "$2.70  1  $2.70",
+          "low_confidence": false
+        },
+        {
+          "description": "SR I0010000065-Add Meats",
+          "qty": 1.0,
+          "unit_price": 0.9,
+          "line_total": 0.9,
+          "original_line": "$0.90  1  $0.90",
+          "low_confidence": false
+        }
+      ],
+      "raw_text": "UNIHAPKA INTERNATIONAL SDN BHD\n11 May 2018 18:54\n(678388-U)\n12, Jalan Tampoi 8/7,Kawasan Perindustrian\nTampoi,8200 Johor Bahru,Johor\nTAX INVOICE\nInvoice # : OR180511021620270\nItem            Qty         Total\n$2.00        1         $2.00\nSR I00100000004- Egg\n$1.10        1         $1.10\nSR I0010000015- Vegetable\n$1.10        1         $1.10\nSR I00100000001- Chicken\n$2.70        1         $2.70\nSR I0010000065-Add Meats\n$0.90        1         $0.90\nTotal Amount: $7.80\nGST @6%: $0.44\nNet Total: $7.80\nPayment Mode        Amount\nCASH                       $7.80\nChange                    $0.00\nGST Summary\nAmount($)    Tax($)\nSR = GST @6%\n\n$7.80    0.44\n\nGST REG #0006:  15584\nBAR WANG RICE @PERMAS JAYA\n(Price Inclusive Of GST)\nThank You & Come Again!\nLike and Follow Us on Facebook!\nFacebook.com/BarWangRice",
+      "warnings": [
+        "total (7.8) inconsistent with subtotal + tax + service_charge (8.24).",
+        "Unable to parse date; format unclear."
+      ],
+      "confidence": "medium",
+      "created_at": "2025-12-04T05:52:59",
+      "raw_subtotal_text": "Total Amount: $7.80",
+      "raw_total_text": "Net Total: $7.80",
+      "raw_tax_text": "GST @6%: $0.44",
+      "low_confidence": false,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Some amounts don't fully match the total.",
+      "status": "ok",
+      "original_filename": "283.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:52:40.462686",
+  "finished_at": "2025-12-04T05:52:59.673084",
+  "processing_time_seconds": 19.210398
+}

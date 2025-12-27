@@ -1,0 +1,138 @@
+{
+  "receipts": [
+    {
+      "id": 12,
+      "merchant_name": "Gerbang Alaf Restaurants Sdn Bhd",
+      "purchase_date": "2017-04-30T13:29:56",
+      "date_raw": "30/04/2017 13:29:56",
+      "parsed_date": "2017-04-30T13:29:56",
+      "total_amount": 47.15,
+      "currency": "RM",
+      "category": null,
+      "items": [
+        {
+          "description": "1 L DbleCheese",
+          "qty": 1.0,
+          "unit_price": 11.1,
+          "line_total": 11.1,
+          "original_line": "1 L DbleCheese",
+          "low_confidence": false
+        },
+        {
+          "description": "1 Coke NO Ice",
+          "qty": 1.0,
+          "unit_price": null,
+          "line_total": null,
+          "original_line": "1  Coke NO Ice",
+          "low_confidence": true
+        },
+        {
+          "description": "1 Fries",
+          "qty": 1.0,
+          "unit_price": null,
+          "line_total": null,
+          "original_line": "1  Fries",
+          "low_confidence": true
+        },
+        {
+          "description": "1 DbleCheese",
+          "qty": 1.0,
+          "unit_price": 7.7,
+          "line_total": 7.7,
+          "original_line": "1 DbleCheese",
+          "low_confidence": false
+        },
+        {
+          "description": "1 L AyamGoreng NO Ice",
+          "qty": 1.0,
+          "unit_price": 15.25,
+          "line_total": 15.25,
+          "original_line": "1 L AyamGoreng NO Ice",
+          "low_confidence": false
+        },
+        {
+          "description": "1 L Fries",
+          "qty": 1.0,
+          "unit_price": null,
+          "line_total": null,
+          "original_line": "1 L Fries",
+          "low_confidence": true
+        },
+        {
+          "description": "1 L 9Nuggets",
+          "qty": 1.0,
+          "unit_price": 13.1,
+          "line_total": 13.1,
+          "original_line": "1 L 9Nuggets",
+          "low_confidence": false
+        },
+        {
+          "description": "1 Honey Mustard Sauce",
+          "qty": 1.0,
+          "unit_price": null,
+          "line_total": null,
+          "original_line": "1 Honey Mustard Sauce",
+          "low_confidence": true
+        },
+        {
+          "description": "1 French Cheese Sauce",
+          "qty": 1.0,
+          "unit_price": null,
+          "line_total": null,
+          "original_line": "1 French Cheese Sauce",
+          "low_confidence": true
+        },
+        {
+          "description": "1 Coke NO Ice",
+          "qty": 1.0,
+          "unit_price": null,
+          "line_total": null,
+          "original_line": "1 Coke NO Ice",
+          "low_confidence": true
+        },
+        {
+          "description": "1 L Fries",
+          "qty": 1.0,
+          "unit_price": null,
+          "line_total": null,
+          "original_line": "1 L Fries",
+          "low_confidence": true
+        }
+      ],
+      "raw_text": "Your order number is 163\nGerbang Alaf Restaurants Sdn Bhd (65351-M)\nformerly known as\nGolden Arches Restaurants Sdn Bhd\nLicensee of McDonald's\nLevel 6, Bangunan TH, Damansara Uptown3\nNo.3, Jalan SS21/39,47400 Petaling Jaya\nSelangor\n(GST ID No: 000504664064)\nMcDonald's Kota Damansara DT(#178)\nTel No. 03-615*-2180\nTAX INVOICE\nMFY Side 1\nINV# 0017802000159\nQTY ITEM\n1 L DbleCheese\n1  Coke\nNO Ice\n1  Fries\n1 DbleCheese\n1 L AyamGoreng\n1 L  Cola\nNO Ice\n1  Fries\n1 L 9Nuggets\n1 Honey Mustard Sauce\n1 French Cheese Sauce\n1  Coke\nNO Ice\n1  Fries\nEat-In Total (incl GST) 47.15\nTotal Rounded\n47.15\nCash Tendered\n100.00\nChange\n52.85\nTotal INCLUDES 6% GST 2.67\n\nWe'd love to hear your feedback!\nVisit www.mcdfeedback.com.my\nOR\nDownload My McD Feedback from\nGoogle Play/App Store\nto share your experience\nThank You and Please Come Again.\nCustomer Service Hotline : 03-2726-5600",
+      "warnings": [
+        "subtotal_plus_tax_inconsistent_with_total: subtotal=47.15, tax=2.67, total=47.15",
+        "Missing line_total for item: 1 Coke NO Ice",
+        "Missing line_total for item: 1 Fries",
+        "Missing line_total for item: 1 L Fries",
+        "Missing line_total for item: 1 Honey Mustard Sauce",
+        "Missing line_total for item: 1 French Cheese Sauce",
+        "Missing line_total for item: 1 Coke NO Ice",
+        "Missing line_total for item: 1 L Fries",
+        "total (47.15) inconsistent with subtotal + tax + service_charge (49.82)."
+      ],
+      "confidence": "low",
+      "created_at": "2025-12-04T05:49:38",
+      "raw_subtotal_text": "Eat-In Total (incl GST) 47.15",
+      "raw_total_text": "Total Rounded 47.15",
+      "raw_tax_text": "Total INCLUDES 6% GST 2.67",
+      "low_confidence": true,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Some amounts don't fully match the total.",
+      "status": "ok",
+      "original_filename": "169.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:49:12.136942",
+  "finished_at": "2025-12-04T05:49:38.703975",
+  "processing_time_seconds": 26.567033
+}

@@ -1,0 +1,59 @@
+{
+  "receipts": [
+    {
+      "id": 20,
+      "merchant_name": "UNIHAAKKA INTERNATIONAL SDN BHD",
+      "purchase_date": null,
+      "date_raw": "06 May 2018 18:23",
+      "parsed_date": null,
+      "total_amount": 7.3,
+      "currency": "$",
+      "category": null,
+      "items": [
+        {
+          "description": "SR 1001000000060-4 Vege",
+          "qty": 1.0,
+          "unit_price": 5.5,
+          "line_total": 5.5,
+          "original_line": "$5.50",
+          "low_confidence": false
+        },
+        {
+          "description": "SR 100100000065-Add Meats",
+          "qty": 2.0,
+          "unit_price": 0.9,
+          "line_total": 1.8,
+          "original_line": "$0.90",
+          "low_confidence": false
+        }
+      ],
+      "raw_text": "UNIHAAKKA INTERNATIONAL SDN BHD\n06 May 2018 18:23\n(867238-U)\n12, Jalan Tampoi 74/Kawasan Perindustrian\nTampoi,81200 Johor Bahru,Johor\nTAX INVOICE\nInvoice #: OR180506021628\n\nItem   -    Qty     Total\nSR 1001000000060-4 Vege\n$5.50     1     $5.50\nSR 100100000065-Add Meats\n$0.90     2     $1.80\n\nTotal Amount: $7.30\nGST @6%: $0.41\nNett Total: $7.30\n\nPayment Mode   Amount\nCASH           $7.30\nChange          $0.00\n\nGST Summary       Amount($)   Tax($)\nSR - GST @6%            6.90             0.41\n\nGST REG #600566195584\nBAR WANG RICE@PERMAS JAYA\n(Price Inclusive Of GST)\nThank You & Come Again!\nLike and Follow Us on Facebook!\nFacebook.com/BarWangRice",
+      "warnings": [
+        "total (7.3) inconsistent with subtotal + tax + service_charge (7.71).",
+        "Unable to parse date; format unclear."
+      ],
+      "confidence": "medium",
+      "created_at": "2025-12-04T05:52:38",
+      "raw_subtotal_text": "Total Amount: $7.30",
+      "raw_total_text": "Nett Total: $7.30",
+      "raw_tax_text": "GST @6%: $0.41",
+      "low_confidence": false,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Some amounts don't fully match the total.",
+      "status": "ok",
+      "original_filename": "280.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:52:25.315779",
+  "finished_at": "2025-12-04T05:52:38.419578",
+  "processing_time_seconds": 13.103799
+}

@@ -1,0 +1,89 @@
+{
+  "receipts": [
+    {
+      "id": 16,
+      "merchant_name": "GARDENIA BAKERIES (KL) SDN BHD (139386 X)",
+      "purchase_date": "2017-09-02T00:00:00",
+      "date_raw": "02/09/2017",
+      "parsed_date": "2017-09-02T00:00:00",
+      "total_amount": 48.57,
+      "currency": "RM",
+      "category": null,
+      "items": [
+        {
+          "description": "O.C WHITE",
+          "qty": 15.0,
+          "unit_price": 2.13,
+          "line_total": 31.95,
+          "original_line": "O.C WHITE 2.13 15 0 0 15 31.95",
+          "low_confidence": false
+        },
+        {
+          "description": "O.C JUMBO",
+          "qty": 7.0,
+          "unit_price": 2.97,
+          "line_total": 5.94,
+          "original_line": "O.C JUMBO 2.97 7 0 0 7 5.94",
+          "low_confidence": false
+        },
+        {
+          "description": "CR-VANILLA",
+          "qty": 8.0,
+          "unit_price": 0.72,
+          "line_total": -5.76,
+          "original_line": "CR-VANILLA 0.72 8 0 8 -5.76",
+          "low_confidence": false
+        },
+        {
+          "description": "CR-CORN",
+          "qty": 3.0,
+          "unit_price": 0.72,
+          "line_total": 8.64,
+          "original_line": "CR-CORN 0.72 3 0 3 8.64",
+          "low_confidence": false
+        },
+        {
+          "description": "KAYA-PANDON",
+          "qty": 3.0,
+          "unit_price": 2.4,
+          "line_total": 7.2,
+          "original_line": "KAYA-PANDON 2.40 3 0 0 3 7.20",
+          "low_confidence": false
+        }
+      ],
+      "raw_text": "GARDENIA BAKERIES (KL) SDN BHD (139386 X)\nLot 3, Jalan Pelabur 23/1,\n40,300 Shah Alam, Selangor.\nTel: 03-55423228 Fax:03-55423213\nGST ID: 00038 1399040\nTAX INVOICE / ADJUSTMENT NOTE\nCash Inv No.: 7902F755\nVE0514\nMAKASSAR FRESH MARKET SDN BHD\nGROUND FLOOR, NO. 4 & 6,\nJALAN SS 15/4B,\n47500 SUBANG JAYA, SELANGOR\nVE05: Ridzuan (11900)\nDD: 02/09/2017 12:57\nDescription\tU.P Iss Exc D Sale\tAmt(RM)\nO.C WHITE\t2.13\t15\t0\t0\t15\t31.95\nO.C JUMBO\t2.97\t7\t0\t0\t7\t5.94\nTotal 0% supplies:\t37.89\nCR-VANILLA\t0.72\t8\t0\t8\t-5.76\nCR-CORN\t0.72\t3\t0\t3\t8.64\nKAYA-PANDON\t2.40\t3\t0\t0\t3\t7.20\nTotal 6% supplies (excl. GST):\t10.08\nGST:\t0.60\nTotal 6% supplies (Inc. GST):\t10.68\nTotal 0% supplies:\t37.89\nTotal Payable:\t48.57\nE.& O.E.\nReceived above goods in good order condition.\nThe recipient of Gardenia's products is\nrequired to make necessary adjustments to its\ninput tax claims, on the basis of the\nadjustments shown in this Tax Invoice/\nAdjustment Note\nCUSTOMER'S COPY",
+      "warnings": [
+        "items_sum_inconsistent_with_total: items_sum=47.97, total=48.57",
+        "items_sum_inconsistent_with_subtotal: items_sum=47.97, subtotal=37.89",
+        "subtotal_plus_tax_inconsistent_with_total: subtotal=37.89, tax=0.6, total=48.57",
+        "Inconsistent item total for 'O.C JUMBO': line_total (5.94) != qty * unit_price (20.79).",
+        "Inconsistent item total for 'CR-VANILLA': line_total (-5.76) != qty * unit_price (5.76).",
+        "Inconsistent item total for 'CR-CORN': line_total (8.64) != qty * unit_price (2.16).",
+        "subtotal (37.89) inconsistent with sum of item line_totals (47.97).",
+        "total (48.57) inconsistent with subtotal + tax + service_charge (38.49)."
+      ],
+      "confidence": "low",
+      "created_at": "2025-12-04T05:51:20",
+      "raw_subtotal_text": "Total 0% supplies: 37.89",
+      "raw_total_text": "Total Payable: 48.57",
+      "raw_tax_text": "GST: 0.60",
+      "low_confidence": true,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Item totals are inconsistent with receipt total.",
+      "status": "ok",
+      "original_filename": "213.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:50:59.870234",
+  "finished_at": "2025-12-04T05:51:20.802538",
+  "processing_time_seconds": 20.932304
+}

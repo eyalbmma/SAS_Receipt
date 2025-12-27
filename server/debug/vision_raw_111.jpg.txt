@@ -1,0 +1,58 @@
+{
+  "merchant_name": "99 SPEED MART S/B (519537-X)",
+  "purchase_date": "2018-03-31",
+  "date_raw": "31-03-18",
+  "currency": "RM",
+  "items": [
+    {
+      "description": "503 100 PLUS CAN 325ML (ICE) RM1.49",
+      "qty": 1,
+      "unit_price": 1.49,
+      "line_total": 1.49,
+      "original_line": "503 100 PLUS CAN 325ML (ICE) RM1.49",
+      "low_confidence": false
+    },
+    {
+      "description": "501 MALTA CAN 320ML (ICE) RM2.50",
+      "qty": 1,
+      "unit_price": 2.50,
+      "line_total": 2.50,
+      "original_line": "501 MALTA CAN 320ML (ICE) RM2.50",
+      "low_confidence": false
+    },
+    {
+      "description": "Total Sales (Inclusive GST) RM 3.99",
+      "qty": 1,
+      "unit_price": 3.99,
+      "line_total": 3.99,
+      "original_line": "Total Sales (Inclusive GST) RM 3.99",
+      "low_confidence": false
+    },
+    {
+      "description": "Rounding Adjustment RM .01",
+      "qty": 1,
+      "unit_price": .01,
+      "line_total": .01,
+      "original_line": "Rounding Adjustment RM .01",
+      "low_confidence": false
+    },
+    {
+      "description": "Rounding RM 4.00",
+      "qty": 1,
+      "unit_price": 4.00,
+      "line_total": 4.00,
+      "original_line": "Rounding RM 4.00",
+      "low_confidence": false
+    }
+  ],
+  "subtotal": null,
+  "tax": null,
+  "total": 3.99,
+  "raw_subtotal_text": null,
+  "raw_total_text": "Total Sales (Inclusive GST) RM 3.99",
+  "raw_tax_text": null,
+  "low_confidence": false,
+  "warnings": [],
+  "confidence": "high",
+  "raw_text": "99 SPEED MART S/B (519537-X)\nLOT P.T. 2811, JALAN ANGSA,\nTAMAN BERKELEY\n41150 KLANG, SELANGOR\n1317-TRILLIUM SG BESI\nGST ID. NO : 000181747712\nINVOICE NO : 18353/102/T0311\n04:06PM 570842\n31-03-18\n503 100 PLUS CAN 325ML (ICE) RM1.49 s\n501 MALTA CAN 320ML (ICE) RM2.50 s\nTotal Sales (Inclusive GST) RM 3.99\nRounding Adjustment RM .01\nRounding RM 4.00\nCASH RM 10.00\nCHANGE RM 6.00\nGST Summary\nAmount(RM) Tax(RM)\ns = 6% 3.77 .22\nThank You. Please come again\nKeep the invoice for applicable returns"
+}

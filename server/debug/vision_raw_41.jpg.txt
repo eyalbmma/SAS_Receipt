@@ -1,0 +1,170 @@
+{
+  "merchant_name": "POPULAR BOOK CO. (M) SDN BHD",
+  "purchase_date": "2017-12-23",
+  "date_raw": "23/12/17 15:53",
+  "currency": "RM",
+  "items": [
+    {
+      "description": "Shoe White SW110®2S",
+      "qty": 1,
+      "unit_price": 4.29,
+      "line_total": 4.29,
+      "original_line": "Shoe White SW110®2S 4.29 T",
+      "low_confidence": false
+    },
+    {
+      "description": "MR C.TAPE REF WH624R-",
+      "qty": 1,
+      "unit_price": 31.99,
+      "line_total": 31.99,
+      "original_line": "MR C.TAPE REF WH624R- 31.99 T",
+      "low_confidence": false
+    },
+    {
+      "description": "KIT KAT 2F (PM) 17G",
+      "qty": 1,
+      "unit_price": 1.35,
+      "line_total": 1.35,
+      "original_line": "KIT KAT 2F (PM) 17G 1.35 T",
+      "low_confidence": false
+    },
+    {
+      "description": "Oxford-Coin Box",
+      "qty": 1,
+      "unit_price": 0.00,
+      "line_total": 0.00,
+      "original_line": "Oxford-Coin Box ",
+      "low_confidence": true
+    },
+    {
+      "description": "FC GRIP BPO.5 BLK PK",
+      "qty": 1,
+      "unit_price": 4.20,
+      "line_total": 4.20,
+      "original_line": "FC GRIP BPO.5 BLK PK 4.20 T",
+      "low_confidence": false
+    },
+    {
+      "description": "Member Discount",
+      "qty": 1,
+      "unit_price": -0.42,
+      "line_total": -0.42,
+      "original_line": "Member Discount -0.42",
+      "low_confidence": false
+    },
+    {
+      "description": "FC GRIP BPO.5 BLU PK",
+      "qty": 1,
+      "unit_price": 4.20,
+      "line_total": 4.20,
+      "original_line": "FC GRIP BPO.5 BLU PK 4.20 T",
+      "low_confidence": false
+    },
+    {
+      "description": "Member Discount",
+      "qty": 1,
+      "unit_price": -0.42,
+      "line_total": -0.42,
+      "original_line": "Member Discount -0.42",
+      "low_confidence": false
+    },
+    {
+      "description": "3M GlueStick 7m 4's",
+      "qty": 1,
+      "unit_price": 10.59,
+      "line_total": 10.59,
+      "original_line": "3M GlueStick 7m 4's 10.59 T",
+      "low_confidence": false
+    },
+    {
+      "description": "STAT-PROMO SPECIAL",
+      "qty": 1,
+      "unit_price": -3.89,
+      "line_total": -3.89,
+      "original_line": "STAT-PROMO SPECIAL -3.89",
+      "low_confidence": false
+    },
+    {
+      "description": "PU F/C B/L A4 450's",
+      "qty": 1,
+      "unit_price": 16.89,
+      "line_total": 16.89,
+      "original_line": "PU F/C B/L A4 450's 16.89 T",
+      "low_confidence": false
+    },
+    {
+      "description": "STAT-PROMO SPECIAL",
+      "qty": 1,
+      "unit_price": -2.98,
+      "line_total": -2.98,
+      "original_line": "STAT-PROMO SPECIAL -2.98",
+      "low_confidence": false
+    },
+    {
+      "description": "PLUS stapler set 010E",
+      "qty": 1,
+      "unit_price": 8.89,
+      "line_total": 8.89,
+      "original_line": "PLUS stapler set 010E 8.89 T",
+      "low_confidence": false
+    },
+    {
+      "description": "STAT-PROMO SPECIAL",
+      "qty": 1,
+      "unit_price": -3.89,
+      "line_total": -3.89,
+      "original_line": "STAT-PROMO SPECIAL -3.89",
+      "low_confidence": false
+    },
+    {
+      "description": "FC EXM.ERS 4S 187016",
+      "qty": 1,
+      "unit_price": 3.80,
+      "line_total": 3.80,
+      "original_line": "FC EXM.ERS 4S 187016 3.80 T",
+      "low_confidence": false
+    },
+    {
+      "description": "STAT-PROMO SPECIAL",
+      "qty": 1,
+      "unit_price": -0.91,
+      "line_total": -0.91,
+      "original_line": "STAT-PROMO SPECIAL -0.91",
+      "low_confidence": false
+    },
+    {
+      "description": "S4 SUPER S M AKT SPM [BK]",
+      "qty": 1,
+      "unit_price": 9.90,
+      "line_total": 9.90,
+      "original_line": "S4 SUPER S M AKT SPM [BK] 9.90 Z",
+      "low_confidence": false
+    },
+    {
+      "description": "Rev-BTS Promotion",
+      "qty": 1,
+      "unit_price": -1.49,
+      "line_total": -1.49,
+      "original_line": "Rev-BTS Promotion -1.49",
+      "low_confidence": false
+    },
+    {
+      "description": "SUCCESS SPM ADD MATHS[BK]",
+      "qty": 1,
+      "unit_price": 37.00,
+      "line_total": 37.00,
+      "original_line": "SUCCESS SPM ADD MATHS[BK] 37.00 Z",
+      "low_confidence": false
+    },
+    {
+      "description": "Rev-BTS Promotion",
+      "qty": 1,
+      "unit_price": -7.40,
+      "line_total": -7.40,
+      "original_line": "Rev-BTS Promotion -7.40",
+      "low_confidence": false
+    },
+    {
+      "description": "SUCCESS SPM SCI [BK]",
+      "qty": 1,
+      "unit_price

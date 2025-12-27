@@ -1,0 +1,87 @@
+{
+  "receipts": [
+    {
+      "id": 5,
+      "merchant_name": "99 SPEED MART S/B (519537-X)",
+      "purchase_date": "2017-11-20T00:00:00",
+      "date_raw": "20-11-17",
+      "parsed_date": "2017-11-20T00:00:00",
+      "total_amount": 160.17,
+      "currency": "RM",
+      "category": null,
+      "items": [
+        {
+          "description": "1973 PEDIASURE COMPLETE S/S",
+          "qty": 1.0,
+          "unit_price": 17.9,
+          "line_total": 17.9,
+          "original_line": "1973 PEDIASURE COMPLETE S/S",
+          "low_confidence": false
+        },
+        {
+          "description": "069 MILO 2IG",
+          "qty": 1.0,
+          "unit_price": 34.9,
+          "line_total": 34.9,
+          "original_line": "069 MILO 2IG",
+          "low_confidence": false
+        },
+        {
+          "description": "2707 ZING HEING OAT & WHEAT",
+          "qty": 1.0,
+          "unit_price": 4.1,
+          "line_total": 4.1,
+          "original_line": "2707 ZING HEING OAT & WHEAT",
+          "low_confidence": false
+        },
+        {
+          "description": "2693 DISNEY OS112 WIDE NECK",
+          "qty": 1.0,
+          "unit_price": 6.89,
+          "line_total": 6.89,
+          "original_line": "2693 DISNEY OS112 WIDE NECK",
+          "low_confidence": false
+        },
+        {
+          "description": "4385 JOHNSONS PK.5 2IN1 BO",
+          "qty": 1.0,
+          "unit_price": 6.99,
+          "line_total": 6.99,
+          "original_line": "4385 JOHNSONS PK.5 2IN1 BO",
+          "low_confidence": false
+        }
+      ],
+      "raw_text": "99 SPEED MART S/B (519537-X)\nLOT P.T. 2811, JALAN ANGSA, \nTAMAN BERKELEY\n41150 KLANG, SELANGOR\n1413-SETIA ALAM 2\nGST ID. NO : 000018794712\nINVOICE NO : 10222/102/T0341\n\n03:29PM                        562936\n20-11-17\n\n1973 PEDIASURE COMPLETE S/S       RM17.90 s\n069 MILO 2IG                       RM34.90 s\n2707 ZING HEING OAT & WHEAT      RM4.10 s\n2693 DISNEY OS112 WIDE NECK      RM6.89 s\n4385 JOHNSONS PK.5 2IN1 BO        RM6.99 s\n\nTotal Sales (Inclusive GST) RM 149.78\nRounding Adjustment RM .02\nRounding RM 169.00\nCASH RM 200.00\nCHANGE RM 30.20\n\nGST Summary\ns = %\nAmount(RM)             160.17\nTax(RM)                  9.01\n\nThank You. Please come again\nKeep the invoice for aplicable returns",
+      "warnings": [
+        "items_sum_inconsistent_with_total: items_sum=70.78, total=160.17",
+        "items_sum_inconsistent_with_subtotal: items_sum=70.78, subtotal=149.78",
+        "subtotal_plus_tax_inconsistent_with_total: subtotal=149.78, tax=9.01, total=160.17",
+        "subtotal (149.78) inconsistent with sum of item line_totals (70.78).",
+        "total (160.17) inconsistent with subtotal + tax + service_charge (158.79).",
+        "Items total is inconsistent with printed total (items_sum=70.78, total=160.17, ratio=2.26)."
+      ],
+      "confidence": "low",
+      "created_at": "2025-12-04T05:47:04",
+      "raw_subtotal_text": "Total Sales (Inclusive GST) RM 149.78",
+      "raw_total_text": "Total Sales (Inclusive GST) RM 160.17",
+      "raw_tax_text": "Tax(RM) 9.01",
+      "low_confidence": true,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Item totals are inconsistent with receipt total.",
+      "status": "ok",
+      "original_filename": "11.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:46:42.599422",
+  "finished_at": "2025-12-04T05:47:04.145619",
+  "processing_time_seconds": 21.546197
+}

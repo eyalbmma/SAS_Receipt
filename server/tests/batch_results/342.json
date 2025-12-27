@@ -1,0 +1,61 @@
+{
+  "receipts": [
+    {
+      "id": 25,
+      "merchant_name": "RESTORAN WAN",
+      "purchase_date": null,
+      "date_raw": "01-06-2018 14:22",
+      "parsed_date": null,
+      "total_amount": null,
+      "currency": "RM",
+      "category": null,
+      "items": [
+        {
+          "description": "Teh (B)",
+          "qty": 2.0,
+          "unit_price": 2.0,
+          "line_total": 0.0,
+          "original_line": "Teh (B)",
+          "low_confidence": false
+        },
+        {
+          "description": "Take Away",
+          "qty": 2.0,
+          "unit_price": 0.0,
+          "line_total": 0.0,
+          "original_line": "Take Away",
+          "low_confidence": false
+        }
+      ],
+      "raw_text": "RESTORAN WAN\n002043319-\nNo.2, Jalan Temenggong\nSeksyen 9, Bandar Mahkota\n43200 Cheras, S\nGST REG NO: 0013\n\nTax Invoice\n\nINV No.: 1169924  Cashier:\nDate : 01-06-2018 14:22\n\nDescription              Qty     U.\nTeh (B)                       2 x     2\nTake Away                2 x     0\n\nTotal QTY: 4\nTotal (Excluding GST):\nTotal (Inclusive of GST)\nTOTAL :\n\nCASH :\n\nGST Summary                Amount\nZRL                              ( @ 0%)",
+      "warnings": [
+        "Inconsistent item total for 'Teh (B)': line_total (0.0) != qty * unit_price (4.0).",
+        "subtotal is missing.",
+        "total is missing.",
+        "Unable to parse date; format unclear."
+      ],
+      "confidence": "medium",
+      "created_at": "2025-12-04T05:53:54",
+      "raw_subtotal_text": "Total (Excluding GST):",
+      "raw_total_text": "Total (Inclusive of GST)",
+      "raw_tax_text": "GST Summary",
+      "low_confidence": false,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Some amounts don't fully match the total.",
+      "status": "ok",
+      "original_filename": "342.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:53:44.537901",
+  "finished_at": "2025-12-04T05:53:54.497921",
+  "processing_time_seconds": 9.96002
+}

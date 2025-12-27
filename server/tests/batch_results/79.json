@@ -1,0 +1,61 @@
+{
+  "receipts": [
+    {
+      "id": 27,
+      "merchant_name": "ASO ELECTRICAL TRADING SDN BHD",
+      "purchase_date": "2017-10-13T00:00:00",
+      "date_raw": "13/10/2017",
+      "parsed_date": "2017-10-13T00:00:00",
+      "total_amount": 94.6,
+      "currency": "SR",
+      "category": null,
+      "items": [
+        {
+          "description": "SR: CABLE LUG 50MM(M10)",
+          "qty": 10.0,
+          "unit_price": 1.43,
+          "line_total": 15.12,
+          "original_line": null,
+          "low_confidence": null
+        },
+        {
+          "description": "SR: CRIMPING TOOL, HS-38, 5.5MM - 38MM",
+          "qty": 1.0,
+          "unit_price": 75.0,
+          "line_total": 79.5,
+          "original_line": null,
+          "low_confidence": null
+        }
+      ],
+      "raw_text": "ASO ELECTRICAL TRADING SDN BHD\n1000131-K\nNO 31G, JALAN SEPADU C 25/C,\nSECTION 26, TAMAN INDUSTRIES,\nAXIS 40400 SHAH ALAM, SELANGOR.\nTEL : 03-51221701, 51313091 FAX: 03-51215716\nGST NO : 0006839000928\nTAX INVOICE\nBill To :\nReceipt #: CS00088810\nSalesperson:\nCashier: USER\nDate: 13/10/2017\nTime: 11:37:00\nItem        Qty  RSP        (GST)    (GST)   Amount\n101861     10   1.43      1.51     15.12\nSR: CABLE LUG 50MM(M10)\n107645     1    75.00     79.50    79.50\nSR: CRIMPING TOOL, HS-38, 5.5MM - 38MM\nTOT QTY: 11\n94.62\n(Excluded GST) Sub Total : 89.26\nDiscount : 0.00\nTotal GST : 5.36\nRounding : -0.02\nTotal : 94.60\nCASH : 100.00\nChange : 5.40\nGST SUMMARY\nTax Code   %   Amount   GST\nSR           6    89.26   5.35\nTotal : 89.26   5.36\nGOODS SOLD ARE NOT RETURNABLE,\nTHANK YOU.",
+      "warnings": [
+        "Additional fee or tax may be present (e.g., value not detected).",
+        "items_sum_inconsistent_with_subtotal: items_sum=94.62, subtotal=89.26",
+        "Inconsistent item total for 'SR: CABLE LUG 50MM(M10)': line_total (15.12) != qty * unit_price (14.3).",
+        "Inconsistent item total for 'SR: CRIMPING TOOL, HS-38, 5.5MM - 38MM': line_total (79.5) != qty * unit_price (75.0)."
+      ],
+      "confidence": "low",
+      "created_at": "2025-12-04T05:55:04",
+      "raw_subtotal_text": "(Excluded GST) Sub Total: 89.26",
+      "raw_total_text": "Total : 94.60",
+      "raw_tax_text": "Total GST: 5.36",
+      "low_confidence": true,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Item totals are inconsistent with receipt total.",
+      "status": "ok",
+      "original_filename": "79.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:54:48.097893",
+  "finished_at": "2025-12-04T05:55:04.853300",
+  "processing_time_seconds": 16.755407
+}

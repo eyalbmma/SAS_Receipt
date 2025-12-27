@@ -1,0 +1,62 @@
+{
+  "receipts": [
+    {
+      "id": 8,
+      "merchant_name": "HUGO TRADING SDN BHD",
+      "purchase_date": null,
+      "date_raw": "13/01/2018 11:44:30PM",
+      "parsed_date": null,
+      "total_amount": 40.8,
+      "currency": "RM",
+      "category": null,
+      "items": [
+        {
+          "description": "HD 32 X40 1kg",
+          "qty": 2.0,
+          "unit_price": 10.38,
+          "line_total": 22.0,
+          "original_line": "2 PKT 10.38 20.75 22.00 SR",
+          "low_confidence": false
+        },
+        {
+          "description": "GB3648-GARBAGE BAG 36x48 1X15",
+          "qty": 2.0,
+          "unit_price": 8.87,
+          "line_total": 18.8,
+          "original_line": "2 PKT 8 87 17.74 18.80 SR",
+          "low_confidence": false
+        }
+      ],
+      "raw_text": "HUGO TRADING SDN BHD\nBR No. 1160956-H\nLOT 8&9, KOMPLEKS PASAR BORONG\nSELANGOR,\n43300 SERI KEMBANGAN, SEL\n03-89442249,\nGST No. 001552822272\n\nTAX INVOICE\n\n13/01/2018 11:44:30PM\nTRN: C2050063\nCounter 2                           CASHIER 2\nQTY UOM   UNIT Amt   Exc. Amt  Inc GSTC  Taxode\nHD 32 X40 1kg\n2   PKT          10.38         20.75         22.00       SR\nGST @6% + 1.25\nGB3648-GARBAGE BAG 36x48 1X15\n2   PKT          8 87          17.74         18.80       SR\nGST @6% + 1.06\n*Total Qty. 4.00\n\nTotal Includes GST 6%\nCustomer's Payment\nCash\nChange\nGST Summary\nAmount (RM)                  Tax (RM)\nSR = 6 %\n*Goods sold are not returnable\nThank you for shopping at HUGO TRADING SDN BHD",
+      "warnings": [
+        "Additional fee or tax may be present (e.g., value not detected).",
+        "items_sum_inconsistent_with_subtotal: items_sum=40.8, subtotal=38.49",
+        "Inconsistent item total for 'HD 32 X40 1kg': line_total (22.0) != qty * unit_price (20.76).",
+        "Inconsistent item total for 'GB3648-GARBAGE BAG 36x48 1X15': line_total (18.8) != qty * unit_price (17.74).",
+        "Unable to parse date; format unclear."
+      ],
+      "confidence": "low",
+      "created_at": "2025-12-04T05:48:12",
+      "raw_subtotal_text": "Total Includes GST 6%",
+      "raw_total_text": "40.80",
+      "raw_tax_text": "Tax (RM)",
+      "low_confidence": true,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Item totals are inconsistent with receipt total.",
+      "status": "ok",
+      "original_filename": "132.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:47:56.571583",
+  "finished_at": "2025-12-04T05:48:12.077589",
+  "processing_time_seconds": 15.506006
+}

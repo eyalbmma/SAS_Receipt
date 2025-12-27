@@ -1,0 +1,115 @@
+{
+  "receipts": [
+    {
+      "id": 7,
+      "merchant_name": "Segi Cash & Carry Sdn. Bhd.(317041-W)",
+      "purchase_date": null,
+      "date_raw": "06 Jan 2018 05:21pm",
+      "parsed_date": null,
+      "total_amount": 674.0,
+      "currency": "RM",
+      "category": null,
+      "items": [
+        {
+          "description": "MIGHTY MARK DISHWASH 11L 2 x 9.90",
+          "qty": 2.0,
+          "unit_price": 9.9,
+          "line_total": 19.8,
+          "original_line": "MIGHTY MARK DISHWASH 11L\n2 x 9.90",
+          "low_confidence": false
+        },
+        {
+          "description": "CROWN'S POWER PWD DETERGENT 5KG 1 x 11.50 (Disc: 1.60)",
+          "qty": 1.0,
+          "unit_price": 11.5,
+          "line_total": 9.9,
+          "original_line": "CROWN'S POWER PWD DETERGENT 5KG\n1 x 11.50 (Disc: 1.60)",
+          "low_confidence": false
+        },
+        {
+          "description": "UDANG XL 3.18 x 39.90",
+          "qty": 3.18,
+          "unit_price": 39.9,
+          "line_total": 126.88,
+          "original_line": "UDANG XL\n3.18 x 39.90",
+          "low_confidence": false
+        },
+        {
+          "description": "UDANG XL 3.15 x 39.90",
+          "qty": 3.15,
+          "unit_price": 39.9,
+          "line_total": 125.69,
+          "original_line": "UDANG XL\n3.15 x 39.90",
+          "low_confidence": false
+        },
+        {
+          "description": "WIN CENDOL (GROSS 1.5KG, NET 1KG) 2 x 4.51",
+          "qty": 2.0,
+          "unit_price": 4.51,
+          "line_total": 9.02,
+          "original_line": "WIN CENDOL (GROSS 1.5KG, NET 1KG)\n2 x 4.51",
+          "low_confidence": false
+        },
+        {
+          "description": "IKAN BILIS C TIMBANG 1.36 x 55.00",
+          "qty": 1.36,
+          "unit_price": 55.0,
+          "line_total": 74.8,
+          "original_line": "IKAN BILIS C TIMBANG\n1.36 x 55.00",
+          "low_confidence": false
+        },
+        {
+          "description": "AJINOMOTO 20X1KG 1 x 210.00",
+          "qty": 1.0,
+          "unit_price": 210.0,
+          "line_total": 210.0,
+          "original_line": "AJINOMOTO 20X1KG\n1 x 210.00",
+          "low_confidence": false
+        },
+        {
+          "description": "SEGI/LEMBU EMAS OIL 17KG+- 1 x 69.90",
+          "qty": 1.0,
+          "unit_price": 69.9,
+          "line_total": 69.9,
+          "original_line": "SEGI/LEMBU EMAS OIL 17KG+--\n1 x 69.90",
+          "low_confidence": false
+        },
+        {
+          "description": "ARC TEPUNG UBI 10X1KG 1 x 28.00",
+          "qty": 1.0,
+          "unit_price": 28.0,
+          "line_total": 28.0,
+          "original_line": "ARC TEPUNG UBI 10x1KG\n1 x 28.00",
+          "low_confidence": false
+        }
+      ],
+      "raw_text": "Segi Cash & Carry Sdn. Bhd.(317041-W)\nPt17920 Sek U9, Shah Alam\nGST Reg No : 001951645696\n\nInvoice No : 62513\nDate : 06 Jan 2018 05:21pm\nCounter : 02\n\nMIGHTY MARK DISHWASH 11L\n2 x 9.90\nCROWN'S POWER PWD DETERGENT 5KG\n1 x 11.50 (Disc: 1.60)\nUDANG XL\n3.18 x 39.90\nUDANG XL\n3.15 x 39.90\nWIN CENDOL (GROSS 1.5KG, NET 1KG)\n2 x 4.51\nIKAN BILIS C TIMBANG\n1.36 x 55.00\nAJINOMOTO 20X1KG\n1 x 210.00\nSEGI/LEMBU EMAS OIL 17KG+-\n1 x 69.90\nARC TEPUNG UBI 10x1KG\n1 x 28.00\n\nNo of items: 11\nSubtotal Incl. GST:RM 673.99\nRounding:RM 0.01\nTotal Incl. GST:RM 674.00\nVISA xxxx7118: 674.00\nChange:RM\n\nMissed Point Today: 659\nServed by KALAYATHI A/P AYAVOD\n\n********** GST Summary **********\nGST Code  Amount(RM)  Tax(RM)\nS @6.0%   234.63  14.09\nZ @0.0%   425.27  0.00\n\nRef No: 0060066580062513\nGoods Sold Are Not Returnable. TQ",
+      "warnings": [
+        "Inconsistent item total for 'CROWN'S POWER PWD DETERGENT 5KG 1 x 11.50 (Disc: 1.60)': line_total (9.9) != qty * unit_price (11.5).",
+        "Unable to parse date; format unclear."
+      ],
+      "confidence": "medium",
+      "created_at": "2025-12-04T05:47:54",
+      "raw_subtotal_text": "Subtotal Incl. GST:RM 673.99",
+      "raw_total_text": "Total Incl. GST:RM 674.00",
+      "raw_tax_text": "Tax:RM null",
+      "low_confidence": false,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Some amounts don't fully match the total.",
+      "status": "ok",
+      "original_filename": "125.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:47:22.589486",
+  "finished_at": "2025-12-04T05:47:54.530801",
+  "processing_time_seconds": 31.941315
+}

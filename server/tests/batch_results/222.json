@@ -1,0 +1,96 @@
+{
+  "receipts": [
+    {
+      "id": 17,
+      "merchant_name": "GARDENIA BAKERIES (K.L) SDN BHD",
+      "purchase_date": "2017-10-16T00:00:00",
+      "date_raw": "16/10/2017",
+      "parsed_date": "2017-10-16T00:00:00",
+      "total_amount": 42.25,
+      "currency": "RM",
+      "category": null,
+      "items": [
+        {
+          "description": "O.C. WHITE",
+          "qty": 4.0,
+          "unit_price": 2.13,
+          "line_total": 8.52,
+          "original_line": "O.C. WHITE",
+          "low_confidence": false
+        },
+        {
+          "description": "WHOLEMEAL",
+          "qty": 4.0,
+          "unit_price": 2.78,
+          "line_total": 5.56,
+          "original_line": "WHOLEMEAL",
+          "low_confidence": false
+        },
+        {
+          "description": "O.C JUMBO",
+          "qty": 4.0,
+          "unit_price": 2.97,
+          "line_total": 11.88,
+          "original_line": "O.C JUMBO",
+          "low_confidence": false
+        },
+        {
+          "description": "DELICIA-B/SCOTCH",
+          "qty": 2.0,
+          "unit_price": 3.72,
+          "line_total": 7.44,
+          "original_line": "DELICIA-B/SCOTCH",
+          "low_confidence": false
+        },
+        {
+          "description": "CR-B'SCOTCH",
+          "qty": 18.0,
+          "unit_price": 0.72,
+          "line_total": 12.96,
+          "original_line": "CR-B'SCOTCH",
+          "low_confidence": false
+        },
+        {
+          "description": "BUN-SBITS",
+          "qty": 6.0,
+          "unit_price": 0.84,
+          "line_total": -5.04,
+          "original_line": "BUN-SBITS",
+          "low_confidence": false
+        }
+      ],
+      "raw_text": "GARDENIA BAKERIES (K.L) SDN BHD\nLot 3, Jalan Pelabur 23/1,\n40300 Shah Alam, Selangor.\nTel: 03-55423228 Fax:03-55423213\nGST ID: 000381.399040\nTAX INVOICE / ADJUSTMENT NOTE\nCash Inv No.: 70167F714\nDate: 16/10/2017\n\nMAKASSAR FRESH MARKET SDN BHD\nGROUND FLOOR, NO. 4 & 6,\nJALAN SS 15/4B,\n47500 SUBANG JAYA, SELANGOR\nE/F05: Ridzuan (11900)\nDD: 16/10/2017 12:14\n\nDescription\tU.P Iss Exc D Sale Amt(RM)\nO.C. WHITE\t2.13 4 0 0 4 8.52\nWHOLEMEAL\t2.78 4 0 0 4 5.56\nO.C JUMBO\t2.97 4 0 0 4 11.88\n\nTotal 0% supplies: 25.96\n\nDELICIA-B/SCOTCH\t3.72 2 0 0 2 7.44\nCR-B'SCOTCH\t0.72 20 0 18 12.96\nBUN-SBITS\t0.84 0 6 0 -6 -5.04\n\nTotal 6% supplies (excl. GST): 15.36\nGST: 0.93\nTotal 6% supplies (Inc. GST): 16.29\nTotal 0% supplies: 25.96\nTotal Payable: 42.25\n\nE.&O.E.\nReceived above goods in good order condition.\nThe recipient of Gardenia's products is\nrequired to make necessary adjustments to its\ninput tax claims, on the basis of the\nadjustments shown in this Tax Invoice /\nAdjustment Note\nCUSTOMER'S COPY",
+      "warnings": [
+        "items_sum_inconsistent_with_total: items_sum=41.32, total=42.25",
+        "items_sum_inconsistent_with_subtotal: items_sum=41.32, subtotal=25.96",
+        "subtotal_plus_tax_inconsistent_with_total: subtotal=25.96, tax=0.93, total=42.25",
+        "Inconsistent item total for 'WHOLEMEAL': line_total (5.56) != qty * unit_price (11.12).",
+        "Inconsistent item total for 'BUN-SBITS': line_total (-5.04) != qty * unit_price (5.04).",
+        "subtotal (25.96) inconsistent with sum of item line_totals (41.32).",
+        "total (42.25) inconsistent with subtotal + tax + service_charge (26.89)."
+      ],
+      "confidence": "low",
+      "created_at": "2025-12-04T05:51:39",
+      "raw_subtotal_text": "Total 0% supplies: 25.96",
+      "raw_total_text": "Total Payable: 42.25",
+      "raw_tax_text": "GST: 0.93",
+      "low_confidence": true,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Item totals are inconsistent with receipt total.",
+      "status": "ok",
+      "original_filename": "222.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:51:22.850471",
+  "finished_at": "2025-12-04T05:51:39.019194",
+  "processing_time_seconds": 16.168723
+}

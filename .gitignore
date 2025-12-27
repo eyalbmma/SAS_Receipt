@@ -1,0 +1,26 @@
+# secrets
+.env
+.env.*
+**/.env
+**/.env.*
+
+# client
+client/node_modules/
+client/dist/
+client/build/
+client/.vite/
+
+# server
+server/__pycache__/
+server/**/*.pyc
+server/.venv/
+server/venv/
+
+# db / logs
+server/*.db
+server/**/*.db
+*.log
+
+# IDE
+.vscode/
+.idea/

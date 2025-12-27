@@ -1,0 +1,54 @@
+{
+  "receipts": [
+    {
+      "id": 10,
+      "merchant_name": "POPULAR BOOK CO. (M) SDN BHD",
+      "purchase_date": "2018-03-08T18:04:00",
+      "date_raw": "08/03/18 18:04",
+      "parsed_date": "2018-03-08T18:04:00",
+      "total_amount": 12.15,
+      "currency": "RM",
+      "category": null,
+      "items": [
+        {
+          "description": "IC&License Hol 3552 30pc 0.45",
+          "qty": 30.0,
+          "unit_price": 0.45,
+          "line_total": 13.5,
+          "original_line": "30pc 0.45",
+          "low_confidence": false
+        }
+      ],
+      "raw_text": "POPULAR BOOK CO. (M) SDN BHD\n(Co. No. 113825-W)\n(GST Reg No. 001492992000)\nNo 8, Jalan 7/118B, Desa Tun Razak\n56000 Kuala Lumpur, Malaysia\nAEON SHAH ALAM\nTel : 03-5235214\n\n08/03/18 18:04  Slip No.: 8010180431\nSupervisor           Trans: 196798\n\nMember Card No: 1001016868849\nCard Expiry: 31/05/18\n\nDescription               Amount\nIC&License Hol 3552\n30pc 0.45                 13.50 T\nMember Discount           -1.35\nTotal RM Incl. of GST\nCash\nItem Count                30\nGST Summary    Amount (RM)  Tax (RM)\nT @ 6%                  11.46    0.69\nTotal Savings             -1.35\n\nBE A POPULAR CARD MEMBER\nAND ENJOY SPECIAL DISCOUNTS\nTHANK YOU. PLEASE COME AGAIN.\nwww.popular.com.my\nBuy Chinese books online\nwww.popularonline.com.my",
+      "warnings": [
+        "items_sum_inconsistent_with_total: items_sum=13.50, total=12.15",
+        "items_sum_inconsistent_with_subtotal: items_sum=13.5, subtotal=12.15",
+        "subtotal_plus_tax_inconsistent_with_total: subtotal=12.15, tax=0.69, total=12.15",
+        "subtotal (12.15) inconsistent with sum of item line_totals (13.50).",
+        "total (12.15) inconsistent with subtotal + tax + service_charge (12.84)."
+      ],
+      "confidence": "low",
+      "created_at": "2025-12-04T05:48:44",
+      "raw_subtotal_text": "Total RM Incl. of GST 12.15",
+      "raw_total_text": "Total RM Incl. of GST 12.15",
+      "raw_tax_text": "Tax (RM) 0.69",
+      "low_confidence": true,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Item totals are inconsistent with receipt total.",
+      "status": "ok",
+      "original_filename": "140.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:48:32.556368",
+  "finished_at": "2025-12-04T05:48:44.955523",
+  "processing_time_seconds": 12.399155
+}

@@ -1,0 +1,107 @@
+{
+  "receipts": [
+    {
+      "id": 18,
+      "merchant_name": "99 SPEED MART S/B (519537-X)",
+      "purchase_date": "2016-01-13T00:00:00",
+      "date_raw": "13-01-16",
+      "parsed_date": "2016-01-13T00:00:00",
+      "total_amount": 71.6,
+      "currency": "RM",
+      "category": null,
+      "items": [
+        {
+          "description": "MASSIMO WHEAT GERM 400",
+          "qty": 1.0,
+          "unit_price": 2.25,
+          "line_total": 2.25,
+          "original_line": "9500 MASSIMO WHEAT GERM 400",
+          "low_confidence": false
+        },
+        {
+          "description": "PANTENE HAIR FALL CONT",
+          "qty": 1.0,
+          "unit_price": 10.95,
+          "line_total": 10.95,
+          "original_line": "1988 PANTENE HAIR FALL. CONT",
+          "low_confidence": false
+        },
+        {
+          "description": "PANTENE TTL DAMAGE CARE",
+          "qty": 1.0,
+          "unit_price": 10.95,
+          "line_total": 10.95,
+          "original_line": "739 PANTENE TTL DAMAGE CARE",
+          "low_confidence": false
+        },
+        {
+          "description": "AJI-SHIO BLACK PEPPER",
+          "qty": 1.0,
+          "unit_price": 5.75,
+          "line_total": 5.75,
+          "original_line": "1817 AJI-SHIO BLACK PEPPER",
+          "low_confidence": false
+        },
+        {
+          "description": "COLGATE BERUS GIGI ZIG",
+          "qty": 1.0,
+          "unit_price": 7.2,
+          "line_total": 7.2,
+          "original_line": "2747 COLGATE BERUS GIGI ZIG",
+          "low_confidence": false
+        },
+        {
+          "description": "COLGATE GREAT REGULAR",
+          "qty": 1.0,
+          "unit_price": 7.5,
+          "line_total": 7.5,
+          "original_line": "2267 COLGATE GREAT REGULAR",
+          "low_confidence": false
+        },
+        {
+          "description": "YED'S SOYA BEAN PEK 4X6",
+          "qty": 1.0,
+          "unit_price": 13.5,
+          "line_total": 13.5,
+          "original_line": "532 YED'S SOYA BEAN PEK 4X6",
+          "low_confidence": false
+        },
+        {
+          "description": "YED'S TEH BUNGA PEK 4X6",
+          "qty": 1.0,
+          "unit_price": 13.5,
+          "line_total": 13.5,
+          "original_line": "533 YED'S TEH BUNGA PEK 4X6",
+          "low_confidence": false
+        }
+      ],
+      "raw_text": "99 SPEED MART S/B (519537-X)\nLOT P.T. 33198, BATU 4\nJALAN KAPAR, MUKIM KAPAR\n42100 KLANG, SELANGOR\n1605-TMN SRI BINTANG\nGST ID. NO : 000181747712\n\nINVOICE NO : 17545/102/T0040\n\n11:29AM  558853\n13-01-16\n\n9500 MASSIMO WHEAT GERM 400   RM2.25 s\n1988 PANTENE HAIR FALL. CONT   RM10.95 s\n739 PANTENE TTL DAMAGE CARE   RM10.95 s\n1817 AJI-SHIO BLACK PEPPER   RM5.75 s\n2747 COLGATE BERUS GIGI ZIG   RM7.20 s\n2267 COLGATE GREAT REGULAR   RM7.50 s\n532 YED'S SOYA BEAN PEK 4X6   RM13.50 s\n533 YED'S TEH BUNGA PEK 4X6   RM13.50 s\n-----------------------------------\nTotal Sales (Inclusive GST) RM 71.60\nCREDIT RM 71.60\nCHANGE RM .00\n-----------------------------------\nGST Summary    Amount(RM)   Tax(RM)\ns = 6%:\n67.55\n4.05\n\nThank You. Please come again\nKeep the invoice for applicable returns",
+      "warnings": [
+        "subtotal_plus_tax_inconsistent_with_total: subtotal=71.6, tax=4.05, total=71.6",
+        "total (71.6) inconsistent with subtotal + tax + service_charge (75.65)."
+      ],
+      "confidence": "low",
+      "created_at": "2025-12-04T05:52:05",
+      "raw_subtotal_text": "Total Sales (Inclusive GST) RM 71.60",
+      "raw_total_text": "Total Sales (Inclusive GST) RM 71.60",
+      "raw_tax_text": "Tax(RM) 4.05",
+      "low_confidence": true,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Some amounts don't fully match the total.",
+      "status": "ok",
+      "original_filename": "242.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:51:41.045304",
+  "finished_at": "2025-12-04T05:52:05.349314",
+  "processing_time_seconds": 24.30401
+}

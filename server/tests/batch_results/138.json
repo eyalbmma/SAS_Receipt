@@ -1,0 +1,72 @@
+{
+  "receipts": [
+    {
+      "id": 9,
+      "merchant_name": "POPULAR BOOK CO. (M) SDN BHD",
+      "purchase_date": "2018-03-05T00:00:00",
+      "date_raw": "05/03/18",
+      "parsed_date": "2018-03-05T00:00:00",
+      "total_amount": 30.5,
+      "currency": "RM",
+      "category": null,
+      "items": [
+        {
+          "description": "PB 2D R/FILE A4 40MM 2pc @ 7.98",
+          "qty": 2.0,
+          "unit_price": 7.98,
+          "line_total": 15.98,
+          "original_line": "PB 2D R/FILE A4 40MM 2pc @ 7.98",
+          "low_confidence": false
+        },
+        {
+          "description": "PLASTIC RULER 20CM -",
+          "qty": 0.0,
+          "unit_price": 0.0,
+          "line_total": -0.8,
+          "original_line": "PLASTIC RULER 20CM -",
+          "low_confidence": false
+        },
+        {
+          "description": "PB SHT/P 11H A4 50'S",
+          "qty": 0.0,
+          "unit_price": 0.0,
+          "line_total": 16.9,
+          "original_line": "PB SHT/P 11H A4 50'S",
+          "low_confidence": false
+        }
+      ],
+      "raw_text": "POPULAR BOOK CO. (M) SDN BHD\n(Co. No. 113825-W)\n(GST Reg No. 0014929292000)\nNo 8, Jalan 7/118B, Desa Tun Razak\n56000 Kuala Lumpur, Malaysia\nEMPIRE SHOPPING GALLERY\nTel : 03-56319320\n\n05/03/18 13:56 Slip No: 102031386\nHanum Trans: 261486\n\nMember Card No: 100101668849\nCard Expiry: 31/05/18\n\nDescription Amount\n\nNo Plastic Bag Campai 0.20 T\nSpring Issue 20% Reba\n\nPB 2D R/FILE A4 40MM\n2pc @ 7.98 15.98 T\nStat-Buy 2@RM 13 -2.98\nMember Discount\nPLASTIC RULER 20CM -\nMember Discount\nPB SHT/P 11H A4 50'S\nMember Discount\n\nTotal RM Incl. of GST 30.48\nRounding Adj 0.02\nTotal RM 30.50\nCash -50.50\nCHANGE 20.00\n\nItem Count\nGST Summary Amount (RM) Tax (RM)\nT @ 6% 28.75 1.73\nZ @ 0% 0.00 0.00\n\nTotal Savings -4.90\n\nBE A POPULAR CARD MEMBER\nAND ENJOY SPECIAL DISCOUNTS\nTHANK YOU. PLEASE COME AGAIN.\n\nwww.popular.com.my\nBuy Chinese books online\nwww.popularonline.com.my",
+      "warnings": [
+        "items_sum_inconsistent_with_total: items_sum=32.08, total=30.50",
+        "items_sum_inconsistent_with_subtotal: items_sum=32.08, subtotal=30.48",
+        "subtotal_plus_tax_inconsistent_with_total: subtotal=30.48, tax=1.73, total=30.5",
+        "Inconsistent item total for 'PLASTIC RULER 20CM -': line_total (-0.8) != qty * unit_price (0.0).",
+        "Inconsistent item total for 'PB SHT/P 11H A4 50'S': line_total (16.9) != qty * unit_price (0.0).",
+        "subtotal (30.48) inconsistent with sum of item line_totals (32.08).",
+        "total (30.5) inconsistent with subtotal + tax + service_charge (32.21)."
+      ],
+      "confidence": "low",
+      "created_at": "2025-12-04T05:48:30",
+      "raw_subtotal_text": "Total RM Incl. of GST 30.48",
+      "raw_total_text": "Total RM 30.50",
+      "raw_tax_text": "Tax (RM) 1.73",
+      "low_confidence": true,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Item totals are inconsistent with receipt total.",
+      "status": "ok",
+      "original_filename": "138.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:48:14.115313",
+  "finished_at": "2025-12-04T05:48:30.503470",
+  "processing_time_seconds": 16.388157
+}

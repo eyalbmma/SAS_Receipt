@@ -1,0 +1,59 @@
+{
+  "receipts": [
+    {
+      "id": 22,
+      "merchant_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+      "purchase_date": null,
+      "date_raw": "03 May 2018",
+      "parsed_date": null,
+      "total_amount": 8.2,
+      "currency": "$",
+      "category": null,
+      "items": [
+        {
+          "description": "SR I001000000035 - 1 Meat + 3 Vege",
+          "qty": 1.0,
+          "unit_price": 7.1,
+          "line_total": 7.1,
+          "original_line": "SR I001000000035 - 1 Meat + 3 Vege",
+          "low_confidence": false
+        },
+        {
+          "description": "SR I001000000015 - Vegetable",
+          "qty": 1.0,
+          "unit_price": 1.1,
+          "line_total": 1.1,
+          "original_line": "SR I001000000015 - Vegetable",
+          "low_confidence": false
+        }
+      ],
+      "raw_text": "UNIHAKKA INTERNATIONAL SDN BHD\n03 May 2018 18:27\n(86738-U)\n12, Jalan Tampoi 74,Kawasan Perindustrian Tampoi,81200 Johor Bahru,Johor\nTAX INVOICE\nInvoice #: OR18050302170448\n\nItem            Qty       Total\nSR I001000000035 - 1 Meat + 3 Vege   $7.10    1         $7.10\nSR I001000000015 - Vegetable              $1.10    1         $1.10\n\nTotal Amount: $8.20\nGST @6%: $0.46\nNett Total: $8.20\n\nPayment Mode           Amount\nCASH                  $8.20\nChange                 $0.00\n\nGST Summary\nAmount(s)         Tax(s)\nSR = GST (6%)   7.14          0.46\n\nGST REG #000569159564\nBAR WANG RICE@PERMAS JAYA\n(Price Inclusive Of GST)\nThank You & Come Again!\nLike and Follow Us on FaceBook!\nFacebook.com/BarWangRice",
+      "warnings": [
+        "total ($8.20) inconsistent with subtotal + tax + service_charge (8.66).",
+        "Unable to parse date; format unclear."
+      ],
+      "confidence": "medium",
+      "created_at": "2025-12-04T05:53:15",
+      "raw_subtotal_text": "Total Amount: $8.20",
+      "raw_total_text": "Nett Total: $8.20",
+      "raw_tax_text": "GST @6%: $0.46",
+      "low_confidence": false,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Some amounts don't fully match the total.",
+      "status": "ok",
+      "original_filename": "284.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:53:01.693795",
+  "finished_at": "2025-12-04T05:53:15.773143",
+  "processing_time_seconds": 14.079348
+}

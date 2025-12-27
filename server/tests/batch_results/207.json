@@ -1,0 +1,103 @@
+{
+  "receipts": [
+    {
+      "id": 14,
+      "merchant_name": "GARDENIA BAKERIES (KL) SDN BHD (139386 X)",
+      "purchase_date": "2017-08-01T00:00:00",
+      "date_raw": "01/08/2017",
+      "parsed_date": "2017-08-01T00:00:00",
+      "total_amount": 23.35,
+      "currency": "RM",
+      "category": null,
+      "items": [
+        {
+          "description": "O.C. WHITE",
+          "qty": 4.0,
+          "unit_price": 2.13,
+          "line_total": 8.52,
+          "original_line": "O.C. WHITE          2.13  5  1  0  4    8.52",
+          "low_confidence": false
+        },
+        {
+          "description": "WHOLEMEAL",
+          "qty": 2.0,
+          "unit_price": 2.78,
+          "line_total": 5.56,
+          "original_line": "WHOLEMEAL          2.78  3  1  2  5.56",
+          "low_confidence": false
+        },
+        {
+          "description": "O.C. JUMBO",
+          "qty": 1.0,
+          "unit_price": 2.97,
+          "line_total": 2.97,
+          "original_line": "O.C. JUMBO         2.97  4  3  0  2.97",
+          "low_confidence": false
+        },
+        {
+          "description": "CR-VANILLA",
+          "qty": 10.0,
+          "unit_price": 0.72,
+          "line_total": 7.2,
+          "original_line": "CR-VANILLA         0.72  10 0  0  7.20",
+          "low_confidence": false
+        },
+        {
+          "description": "CR-CORN",
+          "qty": 6.0,
+          "unit_price": 1.38,
+          "line_total": 8.28,
+          "original_line": "CR-CORN            1.38  2  0  0  2.76",
+          "low_confidence": false
+        },
+        {
+          "description": "WF-EGG. V",
+          "qty": 11.0,
+          "unit_price": 1.03,
+          "line_total": -11.33,
+          "original_line": "WF-EGG. V         1.03   11 -11.11",
+          "low_confidence": false
+        },
+        {
+          "description": "KAYA-PANDAN",
+          "qty": 3.0,
+          "unit_price": 2.4,
+          "line_total": 7.2,
+          "original_line": "KAYA-PANDAN        2.40  3  0  0  7.20",
+          "low_confidence": false
+        }
+      ],
+      "raw_text": "GARDENIA BAKERIES (KL) SDN BHD (139386 X)\nLot 3, Jalan Pelabur 23/1,\n40300 Shah Alam, Selangor.\nTel: 03-55423228 Fax:03-55423213\nGST ID: 0000381399040\n\nTAX INVOICE / ADJUSTMENT NOTE\nCash Inv No.: 7861F714\nDate: 01/08/2017\n\nMAKASSAR FRESH MARKET SDN BHD\nGROUND FLOOR, NO. 4 & 6,\nJALAN SS 15/4B,\n47500 SUBANG JAYA, SELANGOR\nVE05: Rizzuand(1900)\nDD: 01/08/2017 12:05\nDescription       U.P  Iss Exc D   Sale  Amt(RM)\nO.C. WHITE       2.13  5  1  0  4    8.52\nWHOLEMEAL        2.78  3  1  2    5.56\nO.C. JUMBO      2.97  4  3  0  2.97\nTotal 0% supplies: 17.05\n\nCR-VANILLA      0.72   10  0  0  7.20\nCR-CORN         1.38   2  0  0  2.76\nWF-EGG. V      1.03    11 -11.11\nKAYA-PANDAN     2.40   3  0  0  7.20\nTotal 6% supplies (excl. GST): 5.95\nGST: 0.35\nTotal 6% supplies (Inc. GST): 6.30\nTotal 0% supplies: 17.05\nTotal Payable: 23.35\n\nE.& O.E.\nReceived above goods in good order condition.\nThe recipient of Gardenia's products is\nrequired to make necessary adjustments to its\ninput tax claims on the basis of the\nadjustments shown in this Tax Invoice /\nAdjustment Note\n\nCUSTOMER'S COPY",
+      "warnings": [
+        "items_sum_inconsistent_with_total: items_sum=28.40, total=23.35",
+        "Additional fee or tax may be present (e.g., value not detected).",
+        "items_sum_inconsistent_with_subtotal: items_sum=28.4, subtotal=17.05",
+        "Inconsistent item total for 'WF-EGG. V': line_total (-11.33) != qty * unit_price (11.33).",
+        "subtotal (17.05) inconsistent with sum of item line_totals (28.40).",
+        "total (23.35) inconsistent with subtotal + tax + service_charge (17.40)."
+      ],
+      "confidence": "low",
+      "created_at": "2025-12-04T05:50:32",
+      "raw_subtotal_text": "Total 0% supplies: 17.05",
+      "raw_total_text": "Total Payable: 23.35",
+      "raw_tax_text": "GST: 0.35",
+      "low_confidence": true,
+      "source": "openai",
+      "needs_manual_review": true,
+      "review_reason": "Item totals are inconsistent with receipt total.",
+      "status": "ok",
+      "original_filename": "207.jpg",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "existing_receipt_id": null,
+      "existing_filename": null
+    }
+  ],
+  "errors": [],
+  "total_files": 1,
+  "processed_files": 1,
+  "error_count": 0,
+  "started_at": "2025-12-04T05:50:07.606244",
+  "finished_at": "2025-12-04T05:50:32.686313",
+  "processing_time_seconds": 25.080069
+}

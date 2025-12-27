@@ -1,0 +1,82 @@
+{
+  "merchant_name": "RESTORAN HOETIM",
+  "purchase_date": "2018-05-28",
+  "date_raw": "28/05/2018 MON TIME 20:15",
+  "currency": "RM",
+  "items": [
+    {
+      "description": "SQUID S",
+      "qty": 1,
+      "unit_price": 25.00,
+      "line_total": 25.00,
+      "original_line": "SQUID S                          RM25.00",
+      "low_confidence": false
+    },
+    {
+      "description": "NOODLES S",
+      "qty": 1,
+      "unit_price": 8.00,
+      "line_total": 8.00,
+      "original_line": "NOODLES S                        RM8.00",
+      "low_confidence": false
+    },
+    {
+      "description": "VEGETABLE S",
+      "qty": 1,
+      "unit_price": 12.00,
+      "line_total": 12.00,
+      "original_line": "VEGETABLE S                     RM12.00",
+      "low_confidence": false
+    },
+    {
+      "description": "MEAT S",
+      "qty": 1,
+      "unit_price": 22.00,
+      "line_total": 22.00,
+      "original_line": "MEAT S                          RM22.00",
+      "low_confidence": false
+    },
+    {
+      "description": "3X @ 1.50",
+      "qty": "3X",
+      "unit_price": 1.50,
+      "line_total": 4.50,
+      "original_line": "3X @ 1.50                       RM4.50",
+      "low_confidence": false
+    },
+    {
+      "description": "RICE S",
+      "qty": 1,
+      "unit_price": 4.50,
+      "line_total": 4.50,
+      "original_line": "RICE S                          RM4.50",
+      "low_confidence": false
+    },
+    {
+      "description": "4X @ 1.70",
+      "qty": "4X",
+      "unit_price": 1.70,
+      "line_total": 6.80,
+      "original_line": "4X @ 1.70                       RM6.80",
+      "low_confidence": false
+    },
+    {
+      "description": "OTHERS S",
+      "qty": 1,
+      "unit_price": 0.00,
+      "line_total": 0.00,
+      "original_line": "OTHERS S                        RM0.00",
+      "low_confidence": false
+    }
+  ],
+  "subtotal": 78.30,
+  "tax": 4.70,
+  "total": 83.00,
+  "raw_subtotal_text": "SUBTOTAL                         RM78.30",
+  "raw_total_text": "TOTAL                            RM83.00",
+  "raw_tax_text": "GST 6%                           RM4.70",
+  "low_confidence": false,
+  "warnings": [],
+  "confidence": "high",
+  "raw_text": "Dms Bpas\nRESTORAN HOETIM\n(002612214-H)\n1-G,JALAN OS 1/3,ONE SELAYANG\nOFF JALAN RAWANG 68100 B.CAVES\nGST NO:000119910400\n(TAX INVOICE)\nDATE  28/05/2018 MON TIME 20:15\nTABLE  #12\nSQUID S                        RM25.00\nNOODLES S                      RM8.00\nVEGETABLE S                   RM12.00\nMEAT S                         RM22.00\n3X @ 1.50                     RM4.50\nRICE S                        RM4.50\n4X @ 1.70                     RM6.80\nOTHERS S                      RM0.00\n                                    11.00xITEMS\nSUBTOTAL                        RM78.30\nTTL                             RM78.30\nGST 6%                           RM4.70\nCHECKS PAID                     RM83.00\nTOTAL                           RM83.00\nCASH                          RM100.00\nCHANGE                         RM17.00\nCLERK 1                       No 000105\nCHK # : 2"
+}

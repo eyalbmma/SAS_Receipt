@@ -1,0 +1,17 @@
+{
+  "receipts": [],
+  "errors": [
+    {
+      "filename": "41.jpg",
+      "error_message": "Failed to process this receipt. The error was logged.",
+      "code": null,
+      "details": null
+    }
+  ],
+  "total_files": 1,
+  "processed_files": 0,
+  "error_count": 1,
+  "started_at": "2025-12-04T05:53:56.540646",
+  "finished_at": "2025-12-04T05:54:29.121952",
+  "processing_time_seconds": 32.581306
+}
